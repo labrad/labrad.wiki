@@ -2,6 +2,10 @@
 
 The latest version of the LabRAD manager is included in this repository. The LabRAD manager can also be downloaded from [sourceforge](http://sourceforge.net/projects/labrad/files/LabRAD/). The Windows executable runs on Mac and Linux under Wine. 
 
+The first time the LabRAD manager is launched, it will display a configuration window:
+
+![Manager Settings](https://raw.githubusercontent.com/wiki/LabRAD/LabRAD/manager_settings.png)
+
 ## Install pylabrad
 
 The instructions are available for [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04), [Mac OS X 10.8 Mountain Lion](wiki/Installation-Mountain-Lion), and [Windows 7](wiki/Installation-Windows-7)
