@@ -96,16 +96,6 @@ Device Servers:
 
 * Ipython shell provides tab completion for LabRAD servers and server settings. On windows [pyreadline](https://pypi.python.org/pypi/pyreadline/2.0) package is additionally required.
 
-## Installation
-
-Install pylabrad on: [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04)
-
-Install pylabrad on: [Mac OS X 10.8 Mountain Lion](wiki/Installation-Mountain-Lion)
-
-Install pylabrad on: [Windows 7](wiki/Installation-Windows-7)
-
-Set up the [Environmental Variables](wiki/Environmental-Variables)
-
 ## Development with Git
 
 [Git Instructions](wiki/Git-Instructions)
