@@ -26,6 +26,14 @@ print (labrad.__version__, labrad.__revision__, labrad.__date__)
 ```
 Note: this prints out the information about the changes of the \_\_init\_\_.py file, which may not be updated if a different file was modified.
 
+Make the first connection. With the manager running run:
+```python
+import labrad
+with cxn as labrad.connect():
+    print cxn
+```
+
+
 ##Environmental Variables
 
 Set up the [Environmental Variables](wiki/Environmental-Variables)
