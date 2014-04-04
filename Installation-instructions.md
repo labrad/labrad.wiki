@@ -1,6 +1,6 @@
 ## Install LabRAD Manager
 
-The LabRAD manager can be downloaded from [sourceforge](http://sourceforge.net/projects/labrad/files/LabRAD/). The Windows executable runs on Mac and Linux under Wine. The latest version is also hosted on this git.
+The latest version of the LabRAD manager is included in this repository. The LabRAD manager can also be downloaded from [sourceforge](http://sourceforge.net/projects/labrad/files/LabRAD/). The Windows executable runs on Mac and Linux under Wine. 
 
 ## Install pylabrad
 
