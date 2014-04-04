@@ -20,10 +20,10 @@ We use pylabrad in order to write servers and clients in python. The instruction
 
 To print out some basic information about the installation, do:
 
-'''python
+```python
 import labrad
 print (labrad.__version__, labrad.__revision__, labrad.__date__)
-'''
+```
 
 Note, this prints out the information about the changes of the \_\_init\_\_.py file. If some other file was updated, it would not be reflected in this information. If more detailed version tracking is required, one may edit 
 
