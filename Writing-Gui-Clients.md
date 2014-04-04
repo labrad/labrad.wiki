@@ -12,16 +12,19 @@ class sampleWidget(QtGui.QWidget):
         super(sampleWidget, self).__init__(parent)
         self.reactor = reactor
         self.connect()
-
+    
     @inlineCallbacks
     def connect(self):
+        #make an asynchronous connection to LabRAD
         from labrad.wrappers import connectAsync
         self.cxn = yield connectAsync()
-
+    
     def closeEvent(self, x):
-        self.reactor.stop()   
+        #stop the reactor when closing the widget
+        self.reactor.stop()
 
 if __name__=="__main__":
+    #join Qt and twisted event loops
     a = QtGui.QApplication( [] )
     import qt4reactor
     qt4reactor.install()
