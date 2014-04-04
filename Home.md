@@ -9,16 +9,18 @@ LabRAD is currently being used in the following labs:
 * Hartmut Haeffner [Group](http://www.physics.berkeley.edu/research/haeffner/), UC Berkeley
 * Wes Campbell [Group](http://campbellgroup.physics.ucla.edu/), UCLA
 
-## Resources
+## Getting Started with LabRAD
+
+* Read about the advantages of using LabRAD for experimental control
+* Follow the installation [instructions](wiki/#installation) below.
 
 
 
+## Additional Resources
 
 You can read more about the LabRAD in the developer's [introduction](http://sourceforge.net/apps/trac/labrad/wiki) and a [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code in maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) along with a [guide](http://sourceforge.net/apps/trac/pylabrad/) for writing servers and clients in python, [pylabrad git](https://github.com/maffoo/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
 
 ## Quick Start
-
-* Follow the installation [instructions](wiki/#installation) below.
 
 * Check the installed [Version](wiki/Check-Version)
 
