@@ -24,12 +24,7 @@ To print out some basic information about the installation, do:
 import labrad
 print (labrad.__version__, labrad.__revision__, labrad.__date__)
 ```
-
-Note, this prints out the information about the changes of the \_\_init\_\_.py file. If some other file was updated, it would not be reflected in this information. If more detailed version tracking is required, one may edit 
-
-    /labrad/__init__.py 
-
-to reflect the latest version and revision from the **trunk**.
+Note: this prints out the information about the changes of the \_\_init\_\_.py file, which may not be updated if a different file was modified.
 
 ##Environmental Variables
 
