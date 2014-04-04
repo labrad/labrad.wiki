@@ -5,9 +5,9 @@
 [LabRAD](http://en.wikipedia.org/wiki/LabRAD) is an open source experimental control software developed by John Martinis [group](http://web.physics.ucsb.edu/~martinisgroup/software.shtml) at UCSB.  It was designed to be modular in order to scale well to deal with the complexity of modern quantum computing experiments. The software is broadly applicable beyond quantum computing efforts and is compatible with all major operating systems. This wiki is meant to provide a tutorial on how to use LabRAD and to facilitate sharing resources across all of the LabRAD users.
 
 LabRAD is currently being used in the following labs:
-* John Martinis [group](http://web.physics.ucsb.edu/~martinisgroup/index.shtml), UCSB
-* Hartmut Haeffner [group](http://www.physics.berkeley.edu/research/haeffner/), UC Berkeley
-* Wes Campbell [group](http://campbellgroup.physics.ucla.edu/), UCLA
+* John Martinis [Group](http://web.physics.ucsb.edu/~martinisgroup/index.shtml), UCSB
+* Hartmut Haeffner [Group](http://www.physics.berkeley.edu/research/haeffner/), UC Berkeley
+* Wes Campbell [Group](http://campbellgroup.physics.ucla.edu/), UCLA
 
 ## Resources
 
