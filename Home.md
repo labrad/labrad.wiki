@@ -12,21 +12,15 @@ LabRAD is currently being used in the following labs:
 ## Getting Started with LabRAD
 
 * Read about the advantages of using LabRAD for experimental control
+* Learn about the LabRAD structure
 * Follow the installation [instructions](wiki/#installation) below.
+* Complete the [tutorial](wiki/#Tutorial) on how to write LabRAD servers and clients.
 
-
-
-## Additional Resources
-
-You can read more about the LabRAD in the developer's [introduction](http://sourceforge.net/apps/trac/labrad/wiki) and a [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code in maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) along with a [guide](http://sourceforge.net/apps/trac/pylabrad/) for writing servers and clients in python, [pylabrad git](https://github.com/maffoo/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
-
-## Quick Start
+## Tutorial
 
 * Check the installed [Version](wiki/Check-Version)
 
 * Start using [node](wiki/Node-Server) server to launch other servers 
-
-## Tutorial
 
 How to use [Units](wiki/Units-in-LabRAD)
 
@@ -123,3 +117,7 @@ Additional installation of lab-specific [settings](wiki/Lab-Installation)
 * Convert all GUIs to use the shared connection object
 * Replace multiplexer configuration file with registry configuration
 * Improved grapher
+
+## Additional Resources
+
+You can read more about the LabRAD in the developer's [introduction](http://sourceforge.net/apps/trac/labrad/wiki) and a [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code in maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) along with a [guide](http://sourceforge.net/apps/trac/pylabrad/) for writing servers and clients in python, [pylabrad git](https://github.com/maffoo/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
