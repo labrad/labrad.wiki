@@ -8,6 +8,8 @@ The ``port`` number should be left as default. Check ``auto-run`` to start the m
 
 ![Manager Running](https://raw.githubusercontent.com/wiki/LabRAD/LabRAD/manager_running.png)
 
+The LabRAD manager comes with a simple firewall that restricts connections from unknown ip addresses. The listed of trusted ip addresses is managed in the ``Show IP restrictions`` button.
+
 ## Install pylabrad
 
 The instructions are available for [Kubuntu 12.04](wiki/Installation-pylabrad-Kubuntu-12.04), [Mac OS X 10.8 Mountain Lion](wiki/Installation-Mountain-Lion), and [Windows 7](wiki/Installation-Windows-7)
