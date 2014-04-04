@@ -29,10 +29,10 @@ Note: this prints out the information about the changes of the \_\_init\_\_.py f
 Make the first connection. With the manager running run:
 ```python
 import labrad
-with cxn as labrad.connect():
+with labrad.connect() as cxn:
     print cxn
 ```
-
+Printing the connection object should give the list of available servers.
 
 ##Environmental Variables
 
