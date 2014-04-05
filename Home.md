@@ -18,8 +18,6 @@ LabRAD is currently being used in the following labs:
 
 ## Tutorial
 
-* Check the installed [Version](wiki/Check-Version)
-
 * Start using [node](wiki/Node-Server) server to launch other servers 
 
 How to use [Units](wiki/Units-in-LabRAD)
