@@ -90,10 +90,6 @@ Device Servers:
 * Tektronix TDS1002B
 * Thorlabs PM100A
 
-## Additional Tips
-
-* Ipython shell provides tab completion for LabRAD servers and server settings. On windows [pyreadline](https://pypi.python.org/pypi/pyreadline/2.0) package is additionally required.
-
 ## Development with Git
 
 [Git Instructions](wiki/Git-Instructions)
