@@ -10,6 +10,10 @@ The ``port`` number should be left as default. Check ``auto-run`` to start the m
 
 The LabRAD manager comes with a simple firewall that restricts connections from unknown ip addresses. The listed of trusted ip addresses is managed in the ``Show IP restrictions`` button.
 
+### Install Registry Editor
+
+* The latest version of a graphical utility to edit the registry is included in this repository. It is also available from LabRAD Modules [sourceforge](http://sourceforge.net/projects/labradmodules/). Similar to the Manager, it's a Windows utility than can run under Wine on other platforms.
+
 ## Install pylabrad
 
 ### Installation
