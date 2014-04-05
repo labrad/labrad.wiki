@@ -18,6 +18,8 @@ LabRAD is currently being used in the following labs:
 
 ## Tutorial
 
+http://krondo.com/blog/?page_id=1327
+
 * Start using [node](wiki/Node-Server) server to launch other servers 
 
 How to use [Units](wiki/Units-in-LabRAD)
