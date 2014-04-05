@@ -74,11 +74,7 @@ to state:
 ### miscellaneous pip packages 
     pip install bitarray ipython psutil treedict
 ### qutip
-    pip install cython
- Download the latest qutip installation and run:
-
-    python setup.py install
-
+    pip install cython && pip install qutip
 ### PyQt 
 
 PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. Download SIP ``4.14.7`` (at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
