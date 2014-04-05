@@ -36,7 +36,7 @@ import labrad
 with labrad.connect() as cxn:
     print cxn
 ```
-Printing the connection object should give the list of available servers.
+Printing the connection object should give the list of running LabRAD servers.
 
 ##Environmental Variables
 
