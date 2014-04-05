@@ -9,7 +9,7 @@ LabRAD is currently being used in the following labs:
 * Hartmut Haeffner [Group](http://www.physics.berkeley.edu/research/haeffner/), UC Berkeley
 * Wes Campbell [Group](http://campbellgroup.physics.ucla.edu/), UCLA
 
-## Getting Started with LabRAD
+## Getting Started
 
 * Read about the advantages of using LabRAD for experimental control
 * Learn about the LabRAD [structure](wiki/LabRAD-structure)
