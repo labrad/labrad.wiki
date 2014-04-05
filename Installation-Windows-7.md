@@ -1,8 +1,3 @@
-## Install LabRAD Manager
-
-* The manager file are found on [LabRAD](http://sourceforge.net/projects/labrad/) sourceforge.
-* One may also want to install RegistryEdtior from LabRAD [Modules](http://sourceforge.net/projects/labradmodules/)
-
 ## Install pylabrad Requirements
 
 * Install python 2.7 http://python.org/download/releases/2.7.3/
