@@ -40,4 +40,4 @@ Printing the connection object should give the list of available servers.
 
 ##Environmental Variables
 
-Set up the [Environmental Variables](wiki/Environmental-Variables)
+Set up the [Environmental Variables](Environmental-Variables)
