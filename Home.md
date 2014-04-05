@@ -34,7 +34,6 @@ Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 
 ##Topics:
 
-* better introduction in one place
 * @setting, description for variables, upper/lower case
 * @inlinecallbacks
 * yield
