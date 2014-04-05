@@ -94,7 +94,3 @@ This section provides a centralized collection of LabRAD and related resources.
 You can read more about the LabRAD in the developer's [introduction](http://sourceforge.net/apps/trac/labrad/wiki) and a [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code in maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) along with a [guide](http://sourceforge.net/apps/trac/pylabrad/) for writing servers and clients in python, [pylabrad git](https://github.com/maffoo/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
 
 * Excellent [tutorial](http://git-scm.com/book) on using Git for version control.
-
-## LabRAD Registry
-
-While the Manager is distributed with the common files, The Registry is experiment-specific and belongs in the ``/experiment_name/`` folder. One can place it there as long as the the location is [updated](LabRAD-Manager) in LabRAD Manager.
