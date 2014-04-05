@@ -12,7 +12,7 @@ LabRAD is currently being used in the following labs:
 ## Getting Started with LabRAD
 
 * Read about the advantages of using LabRAD for experimental control
-* Learn about the LabRAD structure
+* Learn about the LabRAD [structure](wiki/LabRAD-structure)
 * Follow the installation [instructions](wiki/Installation-instructions).
 * Complete the [tutorial](wiki/#Tutorial) on how to write LabRAD servers and clients.
 
