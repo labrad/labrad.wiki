@@ -40,11 +40,9 @@ Printing the connection object should give the list of running LabRAD servers.
 
 ##Environmental Variables
 
-LabRAD makes use of environmental variables to specify 
+We can set environmental variables to specify how to connect to the manager. 
 
-We need to specify environmental variables for LabRAD Servers to connect to the manager that is not running on the same computer. These are (with sample designation):
-
-* LABRADHOST=192.168.169.254
+* ''LABRADHOST'' specifies the address of the LabRAD manager. It may either be ``localhost`` if the manager is running on the same machine, or the ip address of the computer where the manager is running
 
 * LABRADPASSWORD=lab
 
