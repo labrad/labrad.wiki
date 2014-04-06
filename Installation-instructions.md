@@ -22,7 +22,7 @@ We use pylabrad in order to write servers and clients in python. The instruction
 * [Kubuntu 12.04](Installation-pylabrad-Kubuntu-12.04)
 * [Kubuntu 14.04](Installation-pylabrad-Kubuntu-14.04)
 * [Mac OS X 10.8 Mountain Lion](Installation-Mountain-Lion)
-* [Windows 7](Installation-Windows-7).
+* [Windows 7](Installation-Windows-7)
 
 ### First connection
 
