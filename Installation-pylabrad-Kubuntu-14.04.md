@@ -91,11 +91,15 @@ To install SIP:
      make
      sudo make install
 
-Download the latest PyQt version (4.10.2 at the time of writing this) from <http://www.riverbankcomputing.co.uk/software/pyqt/download>
+We will download the latest PyQt version (``4.10.4`` at the time of writing this) from <http://www.riverbankcomputing.co.uk/software/pyqt/download>
 
 To install PyQt:
 
     sudo apt-get install qt4-dev-tools libxext-dev libxext6 qt4-designer
+    cd ~/Downloads/
+    wget http://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.10.4/PyQt-x11-gpl-4.10.4.tar.gz
+    tar -xvzf PyQt-x11-gpl-4.10.4.tar.gz
+    cd PyQt-x11-gpl-4.10.4
     workon labrad
     python configure.py
     make
