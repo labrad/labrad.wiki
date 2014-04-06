@@ -4,7 +4,7 @@ In general, virtualenv and virtualenvwrapper python packages provide a good way 
 
 Kubuntu 12.04 comes with Python 2.7.6 we will use it to create virtual environment. First, install pip:
 
-    sudo apt-get install python-pip python-dev build-essential
+    sudo apt-get install python-pip python-dev build-essential -y
 
 Then update pip and install virtual environment:
 
@@ -50,7 +50,7 @@ In addition to the basic pylabrad installation, the user may want to install sci
 ### numpy
     pip install numpy
 ### matplotlib
-    sudo apt-get build-dep python-matplotlib
+    sudo apt-get build-dep python-matplotlib -y
     pip install matplotlib
 
 #### configure to use Qt4 backend
@@ -67,7 +67,7 @@ to state:
     backend      : Qt4Agg
 
 ### scipy
-    sudo apt-get install libatlas-base-dev gfortran
+    sudo apt-get install libatlas-base-dev gfortran -y
     pip install scipy
 ### pyserial
     pip install pyserial
@@ -81,7 +81,7 @@ PyQt is needed for development and execution of graphical applications. To insta
 
 To install SIP:
 
-     sudo apt-get install g++ byacc flex
+     sudo apt-get install g++ byacc flex -y
      cd ~/Downloads/
      wget http://sourceforge.net/projects/pyqt/files/sip/sip-4.15.5/sip-4.15.5.tar.gz
      tar -xvzf sip-4.15.5.tar.gz
@@ -95,7 +95,7 @@ We will download the latest PyQt version (``4.10.4`` at the time of writing this
 
 To install PyQt:
 
-    sudo apt-get install qt4-dev-tools libxext-dev libxext6 qt4-designer
+    sudo apt-get install qt4-dev-tools libxext-dev libxext6 qt4-designer -y
     cd ~/Downloads/
     wget http://sourceforge.net/projects/pyqt/files/PyQt4/PyQt-4.10.4/PyQt-x11-gpl-4.10.4.tar.gz
     tar -xvzf PyQt-x11-gpl-4.10.4.tar.gz
