@@ -103,7 +103,7 @@ cd PyQt-x11-gpl-4.10.4
 workon labrad
 python configure.py
 make
-sudo make install
+make install
 ```
 * If you see an error about sipconfig, make sure that sipconfig.py in site-packages has the right ownership.
 
