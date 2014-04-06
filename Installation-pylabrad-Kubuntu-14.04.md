@@ -77,7 +77,7 @@ to state:
     pip install cython && pip install qutip
 ### PyQt 
 
-PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. We will download SIP ``4.15.5`` (latest version at the time of writing this) from<http://www.riverbankcomputing.com/software/sip/download>. 
+PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. We will download SIP ``4.15.5`` (latest version at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
 
 To install SIP:
 
