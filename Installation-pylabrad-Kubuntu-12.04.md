@@ -34,14 +34,15 @@ This is the easiest way but may not provide the latest bug-fixes.
 ### SVN Checkout
 
 Gets the latest source code
-
-    workon labrad
-    pip install twisted
-    cd ~/Downloads
-    sudo apt-get install subversion -y
-    svn co https://svn.code.sf.net/p/pylabrad/svn/trunk pylabrad
-    cd pylabrad
-    python setup.py install
+```bash
+workon labrad
+pip install twisted
+cd ~/Downloads
+sudo apt-get install subversion -y
+svn co https://svn.code.sf.net/p/pylabrad/svn/trunk pylabrad
+cd pylabrad
+python setup.py install
+```
 
 ## Additional Packages
 
@@ -84,23 +85,23 @@ to state:
 PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. Download SIP ``4.14.7`` (at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
 
 To install SIP:
-
-     sudo apt-get install g++ byacc flex
-     workon labrad
-     python configure.py
-     make
-     sudo make install
-
+```bash
+sudo apt-get install g++ byacc flex
+workon labrad
+python configure.py
+make
+sudo make install
+```
 Download the latest PyQt version (4.10.2 at the time of writing this) from <http://www.riverbankcomputing.co.uk/software/pyqt/download>
 
 To install PyQt:
-
-    sudo apt-get install qt4-dev-tools libxext-dev libxext6 qt4-designer
-    workon labrad
-    python configure.py
-    make
-    sudo make install
-
+```bash
+sudo apt-get install qt4-dev-tools libxext-dev libxext6 qt4-designer
+workon labrad
+python configure.py
+make
+sudo make install
+```
 * If you see an error about sipconfig, make sure that sipconfig.py in site-packages has the right ownership.
 
 #### Opal Kelly API
@@ -120,13 +121,13 @@ Then reboot and copy the files in ``API/Python/`` to the ``ok`` subfolder of the
 ## Desktop Shortcuts
 
 It is convenient to make a desktop launch for example, to launch the the node server. To do that, first make a bash script ```startNodeServer.sh``` as follows:
-
-    #!/bin/bash
-    source virtualenvwrapper.sh
-    workon 'labrad'
-    twistd -n labradnode
-    exit 0
- 
+```bash
+#!/bin/bash
+source virtualenvwrapper.sh
+workon 'labrad'
+twistd -n labradnode
+exit 0
+```
 and then make a desktop launcher with the command. The ```-i``` option is necessary for the script to be aware of the standard environmental variables.
 
     bash -i /some_path/startNodeServer.sh
