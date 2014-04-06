@@ -18,7 +18,11 @@ The LabRAD Manager comes with a simple firewall that restricts connections from 
 
 ### Installation
 
-We use pylabrad in order to write servers and clients in python. The instructions on how to install pylabrad are available for [Kubuntu 12.04](Installation-pylabrad-Kubuntu-12.04), [Mac OS X 10.8 Mountain Lion](Installation-Mountain-Lion), and [Windows 7](Installation-Windows-7).
+We use pylabrad in order to write servers and clients in python. The instructions on how to install pylabrad are available on all of the platforms:
+* [Kubuntu 12.04](Installation-pylabrad-Kubuntu-12.04)
+* [Kubuntu 14.04](Installation-pylabrad-Kubuntu-14.04)
+* [Mac OS X 10.8 Mountain Lion](Installation-Mountain-Lion)
+* [Windows 7](Installation-Windows-7).
 
 ### First connection
 
