@@ -23,5 +23,11 @@ To navigate to a directory in the registry
 # navigates to Clients\NI_DAQ_6341 Registry directory
 # Second Boolean argument creates directories that do not exist
 # context is given form the code run above
+# The cd method is analogous to the 'nix command, short for "change directory"
 yield reg.cd(['Clients','NI_DAQ_6341'], True, context=context)
+```
+
+To return to the highest level directory
+```python
+yield reg.cd([''], context=context)
 ```
