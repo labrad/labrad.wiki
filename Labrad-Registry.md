@@ -8,7 +8,7 @@ You can directly interact with the Registry via the LabRAD Registry Editor, or p
 This provides a graphical interface to the LabRAD Registry where you can create key values pairs by clicking buttons and entering values.
 
 
-# Interface with Python
+# Python Interface
 
 Once LabRAD is running you can interface with the Registry in a script.
 
