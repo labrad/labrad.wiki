@@ -14,6 +14,8 @@ Once LabRAD is running you can interface with the Registry in a script.
 
 ### Connect
 
+To connect to the Registry with Python
+
 ```python
 from labrad.wrappers import connectAsync
 
