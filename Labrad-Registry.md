@@ -3,6 +3,11 @@ The LabRAD Registry is a file system with directories that contain key/value pai
 
 You can directly interact with the Registry via the LabRAD Registry Editor, or programmatically.  
 
+# LabRAD Registry Editor
+
+This provides a graphical interface to the LabRAD Registry where you can create key values pairs by clicking buttons and entering values.
+
+
 # Interface with Python
 
 Once LabRAD is running you can interface with the Registry in a script.
