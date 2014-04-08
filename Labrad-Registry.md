@@ -12,6 +12,8 @@ This provides a graphical interface to the LabRAD Registry where you can create 
 
 Once LabRAD is running you can interface with the Registry in a script.
 
+## Connect
+
 ```python
 from labrad.wrappers import connectAsync
 
@@ -21,6 +23,8 @@ reg = yield cxn.registry
 
 context = yield cxn.context()   
 ```
+
+## Navigate
 
 To navigate to a directory in the registry
 
@@ -36,3 +40,5 @@ To return to the highest level directory
 ```python
 yield reg.cd([''], context=context)
 ```
+
+## Key/Value Pairs
