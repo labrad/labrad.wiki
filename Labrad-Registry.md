@@ -8,10 +8,11 @@ You can directly interact with the Registry via the LabRAD Registry Editor, or p
 Once LabRAD is running you can interface with the Registry in a script.
 
 ```python
-    from labrad.wrappers import connectAsync
-    cxn = yield connectAsync()
+from labrad.wrappers import connectAsync
 
-    reg = yield cxn.registry
+cxn = yield connectAsync()
 
-    context = yield cxn.context()   
+reg = yield cxn.registry
+
+context = yield cxn.context()   
 ```
