@@ -30,6 +30,9 @@ Advanced Twisted [Concepts](wiki/Advanced-Twisted)
 
 Learn more about the LabRAD [Manager](wiki/Labrad manager)
 
+Learn more about the [LabRAD Registry](wiki/Labrad Registry)
+
+
 Writing GUI [Clients](wiki/Writing-Gui-Clients)
 
 Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
@@ -87,9 +90,6 @@ Device Servers:
 * Tektronix TDS2014C
 * Tektronix TDS1002B
 * Thorlabs PM100A
-
-## LabRAD Registry
-
 
 
 
