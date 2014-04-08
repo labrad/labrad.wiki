@@ -16,3 +16,12 @@ reg = yield cxn.registry
 
 context = yield cxn.context()   
 ```
+
+To navigate to a directory in the registry
+
+```python
+# navigates to Clients\NI_DAQ_6341 Registry directory
+# Second Boolean argument creates directories that do not exist
+# context is given form the code run above
+yield reg.cd(['Clients','NI_DAQ_6341'], True, context=context)
+```
