@@ -18,7 +18,7 @@ LabRAD is currently being used in the following labs:
 
 ## Tutorial
 
-http://krondo.com/blog/?page_id=1327
+Twisted tutorial: http://krondo.com/blog/?page_id=1327
 
 * Start using [node](wiki/Node-Server) server to launch other servers 
 
