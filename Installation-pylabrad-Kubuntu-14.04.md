@@ -2,7 +2,7 @@
 
 In general, virtualenv and virtualenvwrapper python packages provide a good way to maintain and version-control all the python libraries. The basic idea is that one creates a virtual environment where libraries are installed and maintained. In the virtual environment, libraries don't auto-update and are isolated from the system libraries. This is particularly important in Kubuntu given the system's use of PyQt.This [reference](http://www.doughellmann.com/docs/virtualenvwrapper) provides a good guide to using virtual environments with the virtualenvwrapper class, simplifying the usage. 
 
-Kubuntu 12.04 comes with Python 2.7.6 we will use it to create virtual environment. First, install pip:
+Kubuntu 14.04 comes with Python 2.7.6 we will use it to create virtual environment. First, install pip:
 
     sudo apt-get install python-pip python-dev build-essential -y
 
