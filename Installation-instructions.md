@@ -51,7 +51,7 @@ Printing the connection object should give the list of running LabRAD servers.
 We can set environmental variables to specify how to connect to the Manager. 
 
 * ``LABRADHOST`` specifies the address of the LabRAD Manager so that local servers and clients know where to connect. It may either be ``localhost`` if the Manager is running on the same machine, or the ip address of the computer where the manager is running.
-* ``LABRADHOST`` specifies the password to avoid retyping it every time we connect to the Manager.
+* ``LABRADPASSWORD`` specifies the password to avoid retyping it every time we connect to the Manager.
 * ``LABRADNODE`` is the meaningful name of the current machine, which will be seen by the Manager.
 The port can also be specified with ``LABRADPORT``, but we only use the default. Changing the port will break Delphi-based Registry Editor.
 
