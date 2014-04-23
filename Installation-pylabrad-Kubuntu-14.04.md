@@ -28,8 +28,10 @@ There are two ways to install ``pylabrad`` described in the subsections below.
 This is the easiest way but may not provide the latest bug-fixes.
 
     workon labrad
-    sudo pip install twisted
-    sudo pip install pylabrad
+    pip install twisted
+    pip install pylabrad
+
+In case of errors, may need to run the ```pip install``` commands with ```sudo```.
 
 ### SVN Checkout
 
