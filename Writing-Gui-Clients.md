@@ -38,6 +38,8 @@ As seen in the example, we first create a ``QApplication`` instance and then imp
 
 The created ``sampleWidget`` inherits from the ``QWidget`` class. When constructing ``sampleWidget``, we pass the twisted reactor. This way the widget will know to stop the reactor when it's closed and ``closeEvent`` method is executed. The example also shows the ``connect`` method, which creates an asynchronous connection to the manager. The syntax is the same as while writing servers: use ``yield`` keyword to wait for deferred methods to return a value, and ``@inlineCallbacks`` decorators when yielding.
 
+When the widget is running, you should see 'Sample Widget' in the manager's list of connections.
+
 ## Reactor already installed error
 
 It is important to run ``qt4reactor.install()`` before ever importing the twisted reactor. Otherwise, we will get an error **reactor already installed**. Note that the twisted reactor is imported whenever we import any other LabRAD classes i.e ``from labrad.units import WithUnit``. To avoid the error, all of such imports must be done after ``qt4reactor.install()``. 
