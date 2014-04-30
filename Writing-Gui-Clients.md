@@ -56,7 +56,7 @@ Let's now add some buttons to the widget and wire them up to perform a function.
 
 ![Connected Layout Widget](connectedLayoutWidget.png)
 
-On the left is the input line to provide the name of the registry key. The spin box to the right lets the user enter the value. The submit button submits the key and value pair to the registry. The code is below:
+On the left is the input line to provide the name of the registry key. The spin box to the right lets the user enter the value. The submit button submits the key and value pair to the registry. The code is below, (the file is also available in the ``tutorial`` folder):
 
 ```python
 from twisted.internet.defer import inlineCallbacks
@@ -138,6 +138,9 @@ if __name__=="__main__":
     reactor.run()
 ```
 
+The main difference with the first client is we create a number of widgets inside the ``setupLayout`` method. When the user interacts with the widgets, they emit a signal. For example pressing the ``submit`` button emits the ``pressed`` signal and ``editingFinished`` signal is emitted when the user finished entering something in the input line. These signals are connected to slots, which execute programatic tasks in response to the signals. Upon receiving the ``pressed`` signal, we set the key with the name written on the input line to the value entered in the spin box. When the name of the parameter is changed in the input line, we attempt to look up the parameter value of from the registry.
+
+ 
 # Signaling
 
 [guidelines](Writing-gui-clients-guidelines)
