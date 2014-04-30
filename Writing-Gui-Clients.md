@@ -50,7 +50,7 @@ The twisted reactor is installed inside ``__init__.py`` within the LabRAD direct
 
 # Connecting Layout
 
-'''python
+```python
 from twisted.internet.defer import inlineCallbacks
 from PyQt4 import QtGui
 
@@ -128,7 +128,7 @@ if __name__=="__main__":
     widget = sampleWidget(reactor)
     widget.show()
     reactor.run()
-'''
+```
 
 # Signaling
 
