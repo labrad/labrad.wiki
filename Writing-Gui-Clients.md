@@ -52,6 +52,11 @@ The twisted reactor is installed inside ``__init__.py`` within the LabRAD direct
 
 # Connecting Layout
 
+Let's now add some buttons to the widget and wire them up to perform a function. The widget will be editing the registry, so it will be helpful to have the Registry Editor running concurrently to monitor what's going on.
+
+![Connected Layout Widget](connectedLayoutWidget.png)
+
+
 ```python
 from twisted.internet.defer import inlineCallbacks
 from PyQt4 import QtGui
@@ -131,8 +136,6 @@ if __name__=="__main__":
     widget.show()
     reactor.run()
 ```
-
-![Connected Layout Widget](connectedLayoutWidget.png)
 
 # Signaling
 
