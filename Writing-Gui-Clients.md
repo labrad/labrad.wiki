@@ -56,16 +56,16 @@ The twisted reactor is installed inside ``__init__.py`` within the LabRAD direct
 from twisted.internet.defer import inlineCallbacks
 from PyQt4 import QtGui
 
-class sampleWidget(QtGui.QWidget):
+class connectedLayoutWidget(QtGui.QWidget):
     def __init__(self, reactor, parent=None):
-        super(sampleWidget, self).__init__(parent)
+        super(connectedLayoutWidget, self).__init__(parent)
         self.reactor = reactor
         self.setupLayout()
         self.connect()
     
     def setupLayout(self):
         #setup the layout and make all the widgets
-        self.setWindowTitle('Sample Widget')
+        self.setWindowTitle('Connected Layout Widget')
         #create a horizontal layout
         layout = QtGui.QHBoxLayout()
         #name of the parameter
@@ -86,7 +86,7 @@ class sampleWidget(QtGui.QWidget):
         from labrad.wrappers import connectAsync
         from labrad.errors import Error
         self.Error = Error
-        cxn = yield connectAsync(name = 'Sample Widget')
+        cxn = yield connectAsync(name = 'Connected Layout Widget')
         self.registry = cxn.registry
         self.lineedit.editingFinished.connect(self.on_editing_finished)
         self.submit.pressed.connect(self.on_submit)
@@ -127,7 +127,7 @@ if __name__=="__main__":
     import qt4reactor
     qt4reactor.install()
     from twisted.internet import reactor
-    widget = sampleWidget(reactor)
+    widget = connectedLayoutWidget(reactor)
     widget.show()
     reactor.run()
 ```
