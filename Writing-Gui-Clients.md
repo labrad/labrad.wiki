@@ -40,7 +40,7 @@ The created ``sampleWidget`` inherits from the ``QWidget`` class. When construct
 
 When the widget is running, you should see 'Sample Widget' in the manager's list of connections. Here's the screenshot of the first image: it has a title but not much else.
 
-![](sampleWidget.png)
+![Sample Widget Screenshot](sampleWidget.png)
 
 ## Reactor already installed error
 
@@ -131,6 +131,8 @@ if __name__=="__main__":
     widget.show()
     reactor.run()
 ```
+
+![Connected Layout Widget](connectedLayoutWidget.png)
 
 # Signaling
 
