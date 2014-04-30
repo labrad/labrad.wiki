@@ -138,9 +138,9 @@ if __name__=="__main__":
     reactor.run()
 ```
 
-The main difference with the first client is we create a number of widgets inside the ``setupLayout`` method. When the user interacts with the widgets, they emit a signal. For example pressing the ``submit`` button emits the ``pressed`` signal and ``editingFinished`` signal is emitted when the user finished entering something in the input line. These signals are connected to slots, which execute programatic tasks in response to the signals. 
+The main difference with the first client is we create a number of widgets inside the ``setupLayout`` method. When the user interacts with the widgets, they emit a signal. For example pressing the ``submit`` button emits the ``pressed`` signal and ``editingFinished`` signal is emitted when the user finished entering something in the input line. 
 
-Upon receiving the ``pressed`` signal, we set the key with the name written on the input line to the value entered in the spin box. When the name of the parameter is changed in the input line, we attempt to look up the parameter value of from the registry.
+These emitted signals are connected to slots in the ``connect`` method. The slots execute programatic tasks in response to the signals. Upon receiving the ``pressed`` signal, we set the key with the name written on the input line to the value entered in the spin box. When the name of the parameter is changed in the input line, we attempt to look up the parameter value of from the registry.
 
 # Signaling
 
