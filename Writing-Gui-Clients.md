@@ -148,7 +148,7 @@ In the previous example, we communicate with a server when the user pressed a bu
 
 ![Signal Wdiget](signalWidget.png)
 
-The source code is available in the ```tutorial``` folder.
+The source code is available in the ```tutorial``` folder. As you play with the widget, it's best to use the node server to easily start and stop servers, prompting signals to be emitted.
 
 ```python
 
@@ -218,5 +218,11 @@ if __name__=="__main__":
 
 ```
 
+Every signal we subscribe to requires a unique integer id, in our case we have two: ```SERVER_CONNECT_ID``` and ```SERVER_DISCONNECT_ID```. One then subscribes to the signal by calling the corresponding settings e.g ```yield manager.subscribe_to_named_message('Server Connect', self.SERVER_CONNECT_ID, True)```. Here the first argument is the name of the messaged we're subscribing to. The second argument is the unique id. The boolean true indicates that we are subscribing rather than unsubscribing.
 
+After subscribing to the message, we need to connect the message to the method which will be executed when the message is received. This is done with the line ```yield manager.addListener(listener = self.followServerConnect, source = None, ID = self.SERVER_CONNECT_ID)```. Here ```self.followServerConnect``` is the method which will be called when the ```Server Connect``` message is received. The ID is the same integer used to subscribe to the message.
+
+Open the widget and start and stop a server to make sure everything works. It's best to use the node server: then you can repeatedly start and stop the 'Python Test Server'. Also try starting multiple clients simultaneously, all of them should get the messages.
+
+#
 [guidelines](Writing-gui-clients-guidelines)
