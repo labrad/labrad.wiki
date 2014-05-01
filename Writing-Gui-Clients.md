@@ -142,6 +142,10 @@ The main difference with the first client is we create a number of widgets insid
 
 These emitted signals are connected to slots in the ``connect`` method. The slots execute programatic tasks in response to the signals. Upon receiving the ``pressed`` signal, we set the key with the name written on the input line to the value entered in the spin box. When the name of the parameter is changed in the input line, we attempt to look up the parameter value of from the registry.
 
-# Signaling
+# Receiving Signals From Servers
+
+In the previous example, we communicate with a server when the user pressed a button. Here we show how to update a widget when the signal comes from the server. For the example we use 'Server Connected' and 'Server Disconnected' signals from the managers. These are emitted when the corresponding events take place. This GUI presents a simple log of the events:
+
+
 
 [guidelines](Writing-gui-clients-guidelines)
