@@ -18,15 +18,21 @@ First, we need to provide the node server with a list of directories to scan for
 
 The list of launchable servers can be checked by calling.
 
-    available_servers()
+    node.available_servers()
 
 If a server appears among the available servers, it can be launched with the method
 
+    node.start()
 
-    start()
+Try starting the ```Python Test Server``` by running ```node.start('Python Test Server'). Once the server is started, it should be appear in the list of running servers:
 
+    running = node.running_servers()
 
-In order to easily start all of the required servers, one could use a simple LabRAD script. For an example, see ``/Clients/NodeClient-global.py``
+The servers can also be stopped. For example to stop the ```Python Test Server```, use
+
+    node.stop('Python Test Server')
+
+In order to easily start all of the required servers, one could use a simple LabRAD script iterating over which servers should be started.
 
 # Node Header
 
