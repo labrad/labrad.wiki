@@ -146,6 +146,8 @@ These emitted signals are connected to slots in the ``connect`` method. The slot
 
 In the previous example, we communicate with a server when the user pressed a button. Here we show how to update a widget when the signal comes from the server. For the example we use 'Server Connected' and 'Server Disconnected' signals from the managers. These are emitted when the corresponding events take place. This GUI presents a simple log of the events:
 
+![Signal Wdiget](signalWidget.png)
+
 ```python
 
 from twisted.internet.defer import inlineCallbacks
