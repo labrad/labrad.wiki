@@ -268,4 +268,8 @@ if __name__=="__main__":
     reactor.run()
 ```
 
+Note that the widgets share the same reactor, which is passed to them from ```combinedWidget```. Currently each of the subwidgets make its own asynchronous connection to the LabRAD manager. This is simplest, but is unnecessary as the widgets could share the same connection and work in different contexts. This will be the subject of the next section.
+
+In this example ```combinedWidget``` inherited from the ```QWidget``` class. Try changing it to ```QTabWidget``` and adding each of the subwidgets into a separate tab. You can also create a nice border around the subwidgets by having those inherit from the ```QFrame``` class.
+
 [guidelines](Writing-gui-clients-guidelines)
