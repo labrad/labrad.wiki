@@ -224,5 +224,13 @@ After subscribing to the message, we need to connect the message to the method w
 
 Open the widget and start and stop a server to make sure everything works. It's best to use the node server: then you can repeatedly start and stop the 'Python Test Server'. Also try starting multiple clients simultaneously, all of them should get the messages.
 
-#
+#Combining Widget
+
+Now that we have written several GUI clients, how do we combined them into a single experimental control window? The good news is that the QWidgets we have written are completely modular and resuable. To combine them we create a new widget and add the previously written widgets to its layout. The result looks like this:
+
+![Combined Widget](combinedWidget.png)
+
+and the code is available in the ```tutorial``` folder.
+
+
 [guidelines](Writing-gui-clients-guidelines)
