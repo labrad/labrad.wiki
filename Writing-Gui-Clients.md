@@ -224,7 +224,7 @@ After subscribing to the message, we need to connect the message to the method w
 
 Open the widget and start and stop a server to make sure everything works. It's best to use the node server: then you can repeatedly start and stop the 'Python Test Server'. Also try starting multiple clients simultaneously, all of them should get the messages.
 
-#Combining Widget
+#Combining Widgets
 
 Now that we have written several GUI clients, how do we combined them into a single experimental control window? The good news is that the QWidgets we have written are completely modular and reusable. To combine the ```connectedLayoutWidget``` and the ```signalWidget```, we create a new widget called ```combinedWidget``` and add the previously written widgets to its layout. The result looks like this:
 
@@ -271,5 +271,10 @@ if __name__=="__main__":
 Note that the widgets share the same reactor, which is passed to them from ```combinedWidget```. Currently each of the subwidgets make its own asynchronous connection to the LabRAD manager. This is simplest, but is unnecessary as the widgets could share the same connection and work in different contexts. This will be the subject of the next section.
 
 In this example ```combinedWidget``` inherited from the ```QWidget``` class. Try changing it to ```QTabWidget``` and adding each of the subwidgets into a separate tab. You can also create a nice border around the subwidgets by having those inherit from the ```QFrame``` class.
+
+#Connection Sharing
+
+
+#Automatically reconnecting
 
 [guidelines](Writing-gui-clients-guidelines)
