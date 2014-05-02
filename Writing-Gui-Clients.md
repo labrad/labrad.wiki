@@ -226,11 +226,46 @@ Open the widget and start and stop a server to make sure everything works. It's 
 
 #Combining Widget
 
-Now that we have written several GUI clients, how do we combined them into a single experimental control window? The good news is that the QWidgets we have written are completely modular and resuable. To combine them we create a new widget and add the previously written widgets to its layout. The result looks like this:
+Now that we have written several GUI clients, how do we combined them into a single experimental control window? The good news is that the QWidgets we have written are completely modular and reusable. To combine the ```connectedLayoutWidget``` and the ```signalWidget```, we create a new widget called ```combinedWidget``` and add the previously written widgets to its layout. The result looks like this:
 
 ![Combined Widget](combinedWidget.png)
 
 and the code is available in the ```tutorial``` folder.
+```python
+from PyQt4 import QtGui
+from connectedLayoutWidget import connectedLayoutWidget
+from signalWidget import signalWidget
 
+class combinedWidget(QtGui.QWidget):
+    def __init__(self, reactor, parent=None):
+        super(combinedWidget, self).__init__(parent)
+        self.reactor = reactor
+        self.create_layout()
+    
+    def create_layout(self):
+        '''
+        creates a vertical layout of two widgets
+        '''
+        self.setWindowTitle('Combined Widget')
+        layout = QtGui.QVBoxLayout()
+        connected_w = connectedLayoutWidget(reactor)
+        signaling_w = signalWidget(reactor)
+        layout.addWidget(connected_w)
+        layout.addWidget(signaling_w)
+        self.setLayout(layout)
+        
+    def closeEvent(self, x):
+        self.reactor.stop()
+
+if __name__=="__main__":
+    a = QtGui.QApplication( [] )
+    clipboard = a.clipboard()
+    import qt4reactor
+    qt4reactor.install()
+    from twisted.internet import reactor
+    combinedWidget = combinedWidget(reactor)
+    combinedWidget.show()
+    reactor.run()
+```
 
 [guidelines](Writing-gui-clients-guidelines)
