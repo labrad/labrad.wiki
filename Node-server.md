@@ -10,7 +10,13 @@ The node server is started with the command
 
 Then the node server should then appear in the list of running servers of the Manager. The node server should never need to be restarted. Even if the Manager is restarted, the node server will reconnect automatically.
 
-On the Mac if you followed the installation instructions, use ```twistd-2.7 -n labradnode```.
+On Windows, we explicitly specify the path to ```twistd.py```:
+
+    python C:\Python27\Scripts\twistd.py -n labradnode
+
+On the Mac if you followed the installation instructions, use:
+
+    twistd-2.7 -n labradnode
 
 # Using the node server
 
