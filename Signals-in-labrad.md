@@ -3,7 +3,7 @@
     Import Signal class
     from labrad.server import Signal
 
-    #Create Signal object.
+    # Create Signal object.
     onEvent = Signal( ID, signal_name, data_type)
 
     # e.g. ID = 543617.  The ID can be any number between X and XX
