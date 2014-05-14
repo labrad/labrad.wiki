@@ -40,6 +40,7 @@ class EmitterServer(LabradServer):
     name = 'Emitter Server'
     
     onEvent = Signal(123456, 'signal: emitted signal', 's')
+    "this registers onEvent as a signal class"
     
     def initServer(self):
         return None
@@ -47,26 +48,59 @@ class EmitterServer(LabradServer):
     @setting(1, 'Emit Signal', returns='')
     def emmitSignal(self, c):
         self.onEvent('Output!')
-
-
-### How to setup Listeners
+        "this emits the string 'Output' to all listeners" 
 
 ### How to receive a signal in a simple client
 
-    import labrad
-    from labrad.wrappers import connectAsync
-    from twisted.internet.defer import inlineCallbacks, returnValue
-    from twisted.internet import reactor
+Now lets create a client that will listen for the string signal from the previous example
+
+from twisted.internet.defer import inlineCallbacks
+from PyQt4 import QtGui
+
+class recieverWidget(QtGui.QWidget):
+
+    SERVER_CONNECT_ID = 654321
+
+    def __init__(self, reactor, parent=None):
+        super(recieverWidget, self).__init__(parent)
+        self.reactor = reactor
+        self.setupLayout()
+        self.connect()
+
+    def setupLayout(self):
+        #setup the layout and make all the widgets
+        self.setWindowTitle('Reciever Widget')
+        #create a horizontal layout
+        layout = QtGui.QHBoxLayout()
+        #create the text widget 
+        self.textedit = QtGui.QTextEdit()
+        self.textedit.setReadOnly(True)
+        layout.addWidget(self.textedit)
+        self.setLayout(layout)
+
     @inlineCallbacks
-    def connect():
-        def printSignal(x,y):
-            print x,y
-            reactor.stop()
-    cxn = yield connectAsync()
-    server = yield cxn.data_vault
-    #context = yield cxn.context()
-    yield dv.signal__new_dataset(99901)#, context = context)
-    yield dv.addListener(listener = printSignal, source = None, ID = 99901)#, context = context)
-    print 'now listening'
-    reactor.callWhenRunning(connect)
+    def connect(self):
+        #make an asynchronous connection to LabRAD
+        from labrad.wrappers import connectAsync
+        cxn = yield connectAsync(name = 'Signal Widget')
+        self.server = cxn.emitter_server
+        #subscribe to 'Server Connect' message
+        yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
+        yield self.server.addListener(listener = self.displaySignal, source = None, ID = self.SERVER_CONNECT_ID) 
+
+    def displaySignal(self, cntx, signal):
+        self.textedit.append(signal)
+
+    def closeEvent(self, x):
+        #stop the reactor when closing the widget
+        self.reactor.stop()
+
+if __name__=="__main__":
+    #join Qt and twisted event loops
+    a = QtGui.QApplication( [] )
+    import qt4reactor
+    qt4reactor.install()
+    from twisted.internet import reactor
+    widget = recieverWidget(reactor)
+    widget.show()
     reactor.run()
