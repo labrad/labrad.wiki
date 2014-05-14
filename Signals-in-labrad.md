@@ -52,7 +52,7 @@ class EmitterServer(LabradServer):
 
 ### How to receive a signal in a simple client
 
-Now lets create a client that will listen for the string signal from the previous example
+Now lets create a client that will listen for the string signal from the previous example (note this follows the writing GUI clients format closely and it may be beneficial to finish the GUI client tutorial prior to this tutorial)
 
     from twisted.internet.defer import inlineCallbacks
     from PyQt4 import QtGui
@@ -89,6 +89,8 @@ Now lets create a client that will listen for the string signal from the previou
             yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
             #connect to signal from server (note the method is named from parsed text of the in the server emitter name)
             yield self.server.addListener(listener = self.displaySignal, source = None, ID =      self.SERVER_CONNECT_ID) 
+            #This assigns a slot (function) from the client to the signal emitted from the server
+            #In this case self.displaySignal
 
         def displaySignal(self, cntx, signal):
             self.textedit.append(signal)
