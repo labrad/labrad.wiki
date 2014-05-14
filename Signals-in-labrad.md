@@ -54,53 +54,53 @@ class EmitterServer(LabradServer):
 
 Now lets create a client that will listen for the string signal from the previous example
 
-from twisted.internet.defer import inlineCallbacks
-from PyQt4 import QtGui
+    from twisted.internet.defer import inlineCallbacks
+    from PyQt4 import QtGui
 
-class recieverWidget(QtGui.QWidget):
+    class recieverWidget(QtGui.QWidget):
 
-    SERVER_CONNECT_ID = 654321
+       SERVER_CONNECT_ID = 654321
 
-    def __init__(self, reactor, parent=None):
-        super(recieverWidget, self).__init__(parent)
-        self.reactor = reactor
-        self.setupLayout()
-        self.connect()
+       def __init__(self, reactor, parent=None):
+            super(recieverWidget, self).__init__(parent)
+            self.reactor = reactor
+            self.setupLayout()
+            self.connect()
 
-    def setupLayout(self):
-        #setup the layout and make all the widgets
-        self.setWindowTitle('Reciever Widget')
-        #create a horizontal layout
-        layout = QtGui.QHBoxLayout()
-        #create the text widget 
-        self.textedit = QtGui.QTextEdit()
-        self.textedit.setReadOnly(True)
-        layout.addWidget(self.textedit)
-        self.setLayout(layout)
+        def setupLayout(self):
+            #setup the layout and make all the widgets
+            self.setWindowTitle('Reciever Widget')
+            #create a horizontal layout
+            layout = QtGui.QHBoxLayout()
+            #create the text widget 
+            self.textedit = QtGui.QTextEdit()
+            self.textedit.setReadOnly(True)
+            layout.addWidget(self.textedit)
+            self.setLayout(layout)
 
-    @inlineCallbacks
-    def connect(self):
-        #make an asynchronous connection to LabRAD
-        from labrad.wrappers import connectAsync
-        cxn = yield connectAsync(name = 'Signal Widget')
-        self.server = cxn.emitter_server
-        #subscribe to 'Server Connect' message
-        yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
-        yield self.server.addListener(listener = self.displaySignal, source = None, ID = self.SERVER_CONNECT_ID) 
+        @inlineCallbacks
+        def connect(self):
+            #make an asynchronous connection to LabRAD
+            from labrad.wrappers import connectAsync
+            cxn = yield connectAsync(name = 'Signal Widget')
+            self.server = cxn.emitter_server
+            #subscribe to 'Server Connect' message
+            yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
+            yield self.server.addListener(listener = self.displaySignal, source = None, ID =      self.SERVER_CONNECT_ID) 
 
-    def displaySignal(self, cntx, signal):
-        self.textedit.append(signal)
+        def displaySignal(self, cntx, signal):
+            self.textedit.append(signal)
 
-    def closeEvent(self, x):
-        #stop the reactor when closing the widget
-        self.reactor.stop()
+        def closeEvent(self, x):
+            #stop the reactor when closing the widget
+            self.reactor.stop()
 
-if __name__=="__main__":
-    #join Qt and twisted event loops
-    a = QtGui.QApplication( [] )
-    import qt4reactor
-    qt4reactor.install()
-    from twisted.internet import reactor
-    widget = recieverWidget(reactor)
-    widget.show()
-    reactor.run()
+    if __name__=="__main__":
+        #join Qt and twisted event loops
+        a = QtGui.QApplication( [] )
+        import qt4reactor
+        qt4reactor.install()
+        from twisted.internet import reactor
+        widget = recieverWidget(reactor)
+        widget.show()
+        reactor.run()
