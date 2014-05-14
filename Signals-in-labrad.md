@@ -4,11 +4,17 @@
     from labrad.server import Signal
 
     #Create Signal object.
-    onEvent = Signal( ID, signal name, data_type)
-    #i.e ID = 543617
-    #name = 'signal: interesting information acquired'
-    #info_type = 'i' for integer data
-    #Note this has to be done as a global class variable, i.e
+    onEvent = Signal( ID, signal_name, data_type)
+
+    # e.g. ID = 543617.  The ID can be any number between X and XX
+    # The ID number can not have a leading 0.
+
+    # signal_name = 'signal: interesting information acquired'
+    # Put helpful information for the user about the signal into this string.
+
+    # data_type = 'i' for integer data.  These are the LabRAD data types.
+
+    # Note this has to be done as a global class variable, i.e
 
     class ourserver( LabradServer):
         onEvent = ...
