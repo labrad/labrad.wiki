@@ -1,6 +1,6 @@
 ### How to emit a signal in a server
 
-    Import Signal class
+    import Signal class
     from labrad.server import Signal
 
     # Create a LabRAD Signal object.
