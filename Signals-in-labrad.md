@@ -27,6 +27,24 @@
 
 ### A simple example of a server emitting a signal
 
+"""
+### BEGIN NODE INFO
+[info]
+name = Emitter Server
+version = 1.0
+description = 
+instancename = EmitterServer
+
+[startup]
+cmdline = %PYTHON% %FILE%
+timeout = 20
+
+[shutdown]
+message = 987654321
+timeout = 20
+### END NODE INFO
+"""
+
 from labrad.server import LabradServer, setting, Signal
 from twisted.internet import reactor
 from twisted.internet.defer import inlineCallbacks
@@ -40,7 +58,6 @@ class EmitterServer(LabradServer):
     name = 'Emitter Server'
     
     onEvent = Signal(123456, 'signal: emitted signal', 's')
-    "this registers onEvent as a signal class"
     
     def initServer(self):
         return None
@@ -48,7 +65,10 @@ class EmitterServer(LabradServer):
     @setting(1, 'Emit Signal', returns='')
     def emitSignal(self, c):
         self.onEvent('Output!')
-        "this emits the string 'Output' to all listeners" 
+        
+if __name__ == "__main__":
+    from labrad import util
+    util.runServer(EmitterServer())
 
 ### How to receive a signal in a simple client
 
