@@ -10,8 +10,9 @@
     # The ID number can not have a leading 0.
 
     # signal_name = 'signal: interesting information acquired'
-    # Put helpful information for the user about the signal into this string.
-
+    # This signal name is not trivial, it is what the client uses to connect to the signal
+    #in this instance the client would call server.signal__interesting_information_acquired()
+    #note the parsing of : and spaces 
     # data_type = 'i' for integer data.  These are the LabRAD data types.
 
     # Note this has to be done as a global class variable, i.e
@@ -24,15 +25,29 @@
 
 [LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes)
 
-### Call that signal:
-    onEvent( data, listeners)
+### A simple example of a server emitting a signal
+
+from labrad.server import LabradServer, setting, Signal
+from twisted.internet import reactor
+from twisted.internet.defer import inlineCallbacks
+import labrad
+
+class EmitterServer(LabradServer):
+
     """
-    Is onEvent a function or a class?
+    Basic Emitter Server
     """
-    # e.g. data = 34
-    # e.g. listeners = None if message is sent to everyone listening
-    # or  listeners = set(context.ID) to send to a particular listener of that context
-    Even if signal requires no parameters, still need to do self.onEvent(None).
+    name = 'Emitter Server'
+    
+    onEvent = Signal(123456, 'signal: emitted signal', 's')
+    
+    def initServer(self):
+        return None
+        
+    @setting(1, 'Emit Signal', returns='')
+    def emmitSignal(self, c):
+        self.onEvent('Output!')
+
 
 ### How to setup Listeners
 
