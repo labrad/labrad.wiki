@@ -46,7 +46,7 @@ class EmitterServer(LabradServer):
         return None
         
     @setting(1, 'Emit Signal', returns='')
-    def emmitSignal(self, c):
+    def emitSignal(self, c):
         self.onEvent('Output!')
         "this emits the string 'Output' to all listeners" 
 
@@ -85,7 +85,7 @@ Now lets create a client that will listen for the string signal from the previou
             from labrad.wrappers import connectAsync
             cxn = yield connectAsync(name = 'Signal Widget')
             self.server = cxn.emitter_server
-            #connect to emitter server
+            #connect to emitter server 
             yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
             #connect to signal from server (note the method is named from parsed text of the in the server emitter name)
             yield self.server.addListener(listener = self.displaySignal, source = None, ID =      self.SERVER_CONNECT_ID) 
@@ -108,3 +108,22 @@ Now lets create a client that will listen for the string signal from the previou
         widget = recieverWidget(reactor)
         widget.show()
         reactor.run()
+
+### Lets try it out
+
+Run the server and make sure it is listed in your LabRAD manager 
+
+
+
+now run the client.
+
+In order for the server to emit the signal we must call the function emitSignal() from the emitter server. Open a python terminal, import labrad and connect to the server
+
+    import labrad
+    cxn = labrad.connect(name='python terminal')
+    emitterserver = cxn.emitter_server
+    emitterserver.emit_signal()
+
+You should now see the text 'Output!' on your client GUI
+
+
