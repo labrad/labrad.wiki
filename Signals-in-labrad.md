@@ -12,7 +12,7 @@
     # signal_name = 'signal: interesting information acquired'
     # Put helpful information for the user about the signal into this string.
 
-    # data_type = 'i' for integer data.  These are the LabRAD data types.
+    # data_type = 'i' for integer data.  These are the [LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes).
 
     # Note this has to be done as a global class variable, i.e
 
@@ -22,7 +22,7 @@
     def initServer(self):
         ...
 
-[LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes)
+
 
 ### Call that signal:
     onEvent( data, listeners)
