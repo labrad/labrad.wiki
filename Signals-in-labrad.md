@@ -60,6 +60,7 @@ Now lets create a client that will listen for the string signal from the previou
     class recieverWidget(QtGui.QWidget):
 
        SERVER_CONNECT_ID = 654321
+       "this is an ID for the client to register to the server"
 
        def __init__(self, reactor, parent=None):
             super(recieverWidget, self).__init__(parent)
@@ -84,8 +85,9 @@ Now lets create a client that will listen for the string signal from the previou
             from labrad.wrappers import connectAsync
             cxn = yield connectAsync(name = 'Signal Widget')
             self.server = cxn.emitter_server
-            #subscribe to 'Server Connect' message
+            #connect to emitter server
             yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
+            #connect to signal from server (note the method is named from parsed text of the in the server emitter name)
             yield self.server.addListener(listener = self.displaySignal, source = None, ID =      self.SERVER_CONNECT_ID) 
 
         def displaySignal(self, cntx, signal):
