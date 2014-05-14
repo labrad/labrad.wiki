@@ -21,6 +21,9 @@
         ...
     def initServer(self):
         ...
+
+[LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes)
+
 ### Call that signal:
     onEvent( data, listeners)
     #i.e data = 34
