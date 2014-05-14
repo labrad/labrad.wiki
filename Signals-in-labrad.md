@@ -27,48 +27,48 @@
 
 ### A simple example of a server emitting a signal
 
-"""
-### BEGIN NODE INFO
-[info]
-name = Emitter Server
-version = 1.0
-description = 
-instancename = EmitterServer
-
-[startup]
-cmdline = %PYTHON% %FILE%
-timeout = 20
-
-[shutdown]
-message = 987654321
-timeout = 20
-### END NODE INFO
-"""
-
-from labrad.server import LabradServer, setting, Signal
-from twisted.internet import reactor
-from twisted.internet.defer import inlineCallbacks
-import labrad
-
-class EmitterServer(LabradServer):
-
     """
-    Basic Emitter Server
+    ### BEGIN NODE INFO
+    [info]
+    name = Emitter Server
+    version = 1.0
+    description = 
+    instancename = EmitterServer
+
+    [startup]
+    cmdline = %PYTHON% %FILE%
+    timeout = 20
+
+    [shutdown]
+    message = 987654321
+    timeout = 20
+    ### END NODE INFO
     """
-    name = 'Emitter Server'
+
+    from labrad.server import LabradServer, setting, Signal
+    from twisted.internet import reactor
+    from twisted.internet.defer import inlineCallbacks
+    import labrad
+
+    class EmitterServer(LabradServer):
+
+        """
+        Basic Emitter Server
+        """
+        name = 'Emitter Server'
     
-    onEvent = Signal(123456, 'signal: emitted signal', 's')
+        onEvent = Signal(123456, 'signal: emitted signal', 's')
     
-    def initServer(self):
-        return None
+        def initServer(self):
+            return None
         
-    @setting(1, 'Emit Signal', returns='')
-    def emitSignal(self, c):
-        self.onEvent('Output!')
+        @setting(1, 'Emit Signal', returns='')
+        def emitSignal(self, c):
+            self.onEvent('Output!')
         
-if __name__ == "__main__":
-    from labrad import util
-    util.runServer(EmitterServer())
+    if __name__ == "__main__":
+        from labrad import util
+        util.runServer(EmitterServer())
 
 ### How to receive a signal in a simple client
 
