@@ -26,12 +26,17 @@
 
 ### Call that signal:
     onEvent( data, listeners)
-    #i.e data = 34
-    #i.e listeners = None if message is sent to everyone listening
-    #or  listeners = set(context.ID) to send to a particular listener of that context
+    """
+    Is onEvent a function or a class?
+    """
+    # e.g. data = 34
+    # e.g. listeners = None if message is sent to everyone listening
+    # or  listeners = set(context.ID) to send to a particular listener of that context
     Even if signal requires no parameters, still need to do self.onEvent(None).
 
-### How to receive a singal in a simple client
+### How to setup Listeners
+
+### How to receive a signal in a simple client
 
     import labrad
     from labrad.wrappers import connectAsync
