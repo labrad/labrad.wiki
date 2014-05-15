@@ -10,10 +10,12 @@
     # The ID number can not have a leading 0.
 
     # signal_name = 'signal: interesting information acquired'
-    # This signal name is not trivial, it is what the client uses to connect to the signal
-    #in this instance the client would call server.signal__interesting_information_acquired()
-    #note the parsing of : and spaces 
-    # data_type = 'i' for integer data.  These are the LabRAD data types (see link below for labrad data types).
+    # This signal name is not trivial, it is what the client uses to connect to the 
+    #signal in this instance the client would call 
+    #server.signal__interesting_information_acquired() note the parsing of : and 
+    #spaces.
+    # data_type = 'i' for integer data.  These are the LabRAD data types 
+    #(see link below for labrad data types).
 
     # Note onEvent Signal must be instantiatedt as a global class variable, i.e
 
@@ -59,7 +61,8 @@
         name = 'Emitter Server'
     
         onEvent = Signal(123456, 'signal: emitted signal', 's')
-        #This is the Signal to be emitted with ID# 123456 the name for the client to call is signal__emitted_signal and the labrad type is string
+        #This is the Signal to be emitted with ID# 123456 the name for the 
+        #client to call is signal__emitted_signal and the labrad type is string
     
         def initServer(self):
             return None
@@ -112,9 +115,12 @@ Now lets create a client that will listen for the string signal from the previou
             self.server = cxn.emitter_server
             #connect to emitter server 
             yield self.server.signal__emitted_signal(ID)
-            #connect to signal from server (note the method is named from parsed text of the in the server emitter name)
-            yield self.server.addListener(listener = self.displaySignal, source = None, ID = ID) 
-            #This registers the client as a listener to the server and assigns a slot (function) from the client to the signal emitted from the server
+            #connect to signal from server (note the method is named from parsed 
+            #text of the in the server emitter name)
+            yield self.server.addListener(listener = self.displaySignal, 
+                    source = None, ID = ID) 
+            #This registers the client as a listener to the server and assigns a 
+            #slot (function) from the client to the signal emitted from the server
             #In this case self.displaySignal
 
         def displaySignal(self, cntx, signal):
