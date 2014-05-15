@@ -73,7 +73,7 @@
     if __name__ == "__main__":
         from labrad import util
         util.runServer(EmitterServer())
-```python
+```
 
 ### How to receive a signal in a simple client
 
@@ -133,7 +133,7 @@ Now lets create a client that will listen for the string signal from the previou
         widget = recieverWidget(reactor)
         widget.show()
         reactor.run()
-```python
+```
 ### Lets try it out
 
 Run the server and make sure it is listed in your LabRAD manager 
@@ -141,12 +141,12 @@ Run the server and make sure it is listed in your LabRAD manager
 now run the client, the GUI text box should be displayed and blank.
 
 In order for the server to emit the signal we must call the function emitSignal() from the emitter server. Open a python terminal, import labrad and connect to the server
-
+```python
     import labrad
     cxn = labrad.connect(name='python terminal')
     emitterserver = cxn.emitter_server
     emitterserver.emit_signal()
-
+```
 You should now see the text 'Output!' on your client GUI
 
 
