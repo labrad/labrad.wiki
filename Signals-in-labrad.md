@@ -13,9 +13,9 @@
     # This signal name is not trivial, it is what the client uses to connect to the signal
     #in this instance the client would call server.signal__interesting_information_acquired()
     #note the parsing of : and spaces 
-    # data_type = 'i' for integer data.  These are the LabRAD data types.
+    # data_type = 'i' for integer data.  These are the LabRAD data types [LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes).
 
-    # Note this has to be done as a global class variable, i.e
+    # Note onEvent Signal must be instantiatedt as a global class variable, i.e
 
     class ourserver( LabradServer):
         onEvent = ...
