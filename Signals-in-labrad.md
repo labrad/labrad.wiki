@@ -74,6 +74,7 @@
         from labrad import util
         util.runServer(EmitterServer())
 ```python
+
 ### How to receive a signal in a simple client
 
 Now lets create a client that will listen for the string signal from the previous example (note this follows the writing GUI clients format closely and it may be beneficial to finish the GUI client tutorial prior to this tutorial)
