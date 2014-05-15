@@ -27,6 +27,7 @@
 
 ### A simple example of a server emitting a signal
 
+```python
     """
     ### BEGIN NODE INFO
     [info]
@@ -72,11 +73,11 @@
     if __name__ == "__main__":
         from labrad import util
         util.runServer(EmitterServer())
-
+```python
 ### How to receive a signal in a simple client
 
 Now lets create a client that will listen for the string signal from the previous example (note this follows the writing GUI clients format closely and it may be beneficial to finish the GUI client tutorial prior to this tutorial)
-
+```python
     from twisted.internet.defer import inlineCallbacks
     from PyQt4 import QtGui
 
@@ -131,7 +132,7 @@ Now lets create a client that will listen for the string signal from the previou
         widget = recieverWidget(reactor)
         widget.show()
         reactor.run()
-
+```python
 ### Lets try it out
 
 Run the server and make sure it is listed in your LabRAD manager 
