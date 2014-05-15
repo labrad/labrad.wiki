@@ -1,6 +1,6 @@
 ### How to emit a signal in a server
-
-    #import Signal class
+'''python
+    #Import Signal class
     from labrad.server import Signal
 
     # Create a LabRAD Signal object.
@@ -22,7 +22,7 @@
         ...
     def initServer(self):
         ...
-
+'''
 [LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes)
 
 ### A simple example of a server emitting a signal
