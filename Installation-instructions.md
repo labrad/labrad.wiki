@@ -1,6 +1,6 @@
 ## Install and Configure LabRAD Manager
 
-The latest version of the LabRAD Manager is included in this repository. The LabRAD Manager can also be downloaded from [sourceforge](http://sourceforge.net/projects/labrad/files/LabRAD/). The Manager is a Windows executable that also runs on Mac and Linux under Wine. The first time the LabRAD Manager is launched, it will display a configuration window:
+The latest version of the LabRAD Manager is included in this repository in the New Experiment folder. The LabRAD Manager can also be downloaded from [sourceforge](http://sourceforge.net/projects/labrad/files/LabRAD/). The Manager is a Windows executable that also runs on Mac and Linux under Wine. The first time the LabRAD Manager is launched, it will display a configuration window:
 
 ![Manager Settings](https://raw.githubusercontent.com/wiki/LabRAD/LabRAD/manager_settings.png)
 
