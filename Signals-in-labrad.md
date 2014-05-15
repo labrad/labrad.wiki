@@ -58,13 +58,16 @@
         name = 'Emitter Server'
     
         onEvent = Signal(123456, 'signal: emitted signal', 's')
+        #This is the Signal to be emitted with ID# 123456 the name for the client to call is signal__emitted_signal and the labrad type is string
     
         def initServer(self):
             return None
         
         @setting(1, 'Emit Signal', returns='')
         def emitSignal(self, c):
+        #function that will onEvent to send signal to listeners
             self.onEvent('Output!')
+            #sends signal
         
     if __name__ == "__main__":
         from labrad import util
@@ -79,7 +82,7 @@ Now lets create a client that will listen for the string signal from the previou
 
     class recieverWidget(QtGui.QWidget):
 
-       SERVER_CONNECT_ID = 654321
+       ID = 654321
        "this is an ID for the client to register to the server"
 
        def __init__(self, reactor, parent=None):
@@ -106,10 +109,10 @@ Now lets create a client that will listen for the string signal from the previou
             cxn = yield connectAsync(name = 'Signal Widget')
             self.server = cxn.emitter_server
             #connect to emitter server 
-            yield self.server.signal__emitted_signal(self.SERVER_CONNECT_ID)
+            yield self.server.signal__emitted_signal(ID)
             #connect to signal from server (note the method is named from parsed text of the in the server emitter name)
-            yield self.server.addListener(listener = self.displaySignal, source = None, ID =      self.SERVER_CONNECT_ID) 
-            #This assigns a slot (function) from the client to the signal emitted from the server
+            yield self.server.addListener(listener = self.displaySignal, source = None, ID = ID) 
+            #This registers the client as a listener to the server and assigns a slot (function) from the client to the signal emitted from the server
             #In this case self.displaySignal
 
         def displaySignal(self, cntx, signal):
@@ -133,9 +136,7 @@ Now lets create a client that will listen for the string signal from the previou
 
 Run the server and make sure it is listed in your LabRAD manager 
 
-
-
-now run the client.
+now run the client, the GUI text box should be displayed and blank.
 
 In order for the server to emit the signal we must call the function emitSignal() from the emitter server. Open a python terminal, import labrad and connect to the server
 
