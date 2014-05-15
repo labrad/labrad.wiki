@@ -1,5 +1,5 @@
 ### How to emit a signal in a server
-'''python
+    '''python
     #Import Signal class
     from labrad.server import Signal
 
@@ -22,7 +22,7 @@
         ...
     def initServer(self):
         ...
-'''
+    '''
 [LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes)
 
 ### A simple example of a server emitting a signal
