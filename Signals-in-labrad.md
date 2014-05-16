@@ -17,13 +17,13 @@
     # data_type = 'i' for integer data.  These are the LabRAD data types 
     #(see link below for labrad data types).
 
-    # Note onEvent Signal must be instantiatedt as a global class variable, i.e
+    # Note onEvent Signal must be instantiated as a global class variable, i.e
 
     class ourserver( LabradServer):
         onEvent = ...
         ...
-    def initServer(self):
-        ...
+        def initServer(self):
+            ...
 ```
 [LabRAD data types](http://sourceforge.net/apps/trac/pylabrad/wiki/DataTypes)
 
