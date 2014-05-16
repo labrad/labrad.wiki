@@ -63,9 +63,6 @@
         onEvent = Signal(123456, 'signal: emitted signal', 's')
         #This is the Signal to be emitted with ID# 123456 the name for the 
         #client to call is signal__emitted_signal and the labrad type is string
-    
-        def initServer(self):
-            return None
         
         @setting(1, 'Emit Signal', returns='')
         def emitSignal(self, c):
