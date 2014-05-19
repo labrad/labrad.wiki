@@ -80,6 +80,10 @@ to state:
 
     python setup.py install
 
+### treedict
+    pip install treedict
+
+
 ### PyQt 
 
 PyQt is needed for development and execution of graphical applications. To install, one needs to first build SIP. Download SIP ``4.14.7`` (at the time of writing this) from <http://www.riverbankcomputing.com/software/sip/download>. 
