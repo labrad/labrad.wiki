@@ -1,0 +1,1 @@
+In order to utilize the full server/client functionality of LabRAD you want to set your computers to have static IP addresses.  This is not necessary if you are not using multiple computers in your experiment.
