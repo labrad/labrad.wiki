@@ -5,3 +5,11 @@ To try some very basic testing use the testing_servers branch. Start the BasicSe
 > trial test_BasicServer.py
 
 Several tests should pass.
+
+The two relevant files in this project are at:
+
+\lib\servers\BasicServer.py
+
+and
+
+\tests\lib\servers\test_BasicServer.py
