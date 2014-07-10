@@ -40,6 +40,7 @@ Writing GUI [Clients](wiki/Writing-Gui-Clients)
 Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
 
 
+[Testing LabRAD servers](wiki/Testing-LabRAD-Servers)
 
 ##Topics:
 
