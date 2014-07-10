@@ -15,7 +15,7 @@ LabRAD is currently being used in the following labs:
 * Learn about the LabRAD [structure](wiki/LabRAD-structure).
 * Follow the installation [instructions](wiki/Installation-instructions).
 * [Install](wiki/NewExperiment) some basic servers and clients to start storing data and plotting it
-* Complete the [tutorial](wiki/#Tutorial) on how to write LabRAD servers and clients.
+* Complete the [tutorial](wiki/#tutorial) on how to write LabRAD servers and clients.
 * Setting up supporting [lab infrastructure](wiki/Lab_Infastructure)
 
 ## Tutorial
