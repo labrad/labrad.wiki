@@ -11,7 +11,7 @@ Or Download zope.interface-4.0.1.win-amd64-py2.7.exe (md5) and follow installati
     python setup.py install
 
 
-* Install Twisted 12.2 for Python 2.7 from http://twistedmatrix.com/trac/. Use the 32bit installer.
+* Install Twisted 12.2 for Python 2.7 from http://twistedmatrix.com/trac/wiki/Downloads.
 
 ## Install pylabrad
 
