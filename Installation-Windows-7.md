@@ -33,6 +33,11 @@ Then use the windows shell.
     svn co https://pylabrad.svn.sourceforge.net/svnroot/pylabrad/trunk pylabrad
     setup.py install
 
+## Git
+Pull files from martinez group rep at https://github.com/martinisgroup/pylabrad
+cd into folder with pylabrad
+and in windows shell:
+    setup.py install
 ## Install Additional python modules:
 
 * Install pyserial from http://pypi.python.org/pypi/pyserial . Note that pyserial 2.6 is used with python 2.7.
