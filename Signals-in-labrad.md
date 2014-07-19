@@ -139,9 +139,9 @@ Now lets create a client that will listen for the string signal from the previou
 ```
 ### Lets try it out
 
-Run the server and make sure it is listed in your LabRAD manager 
+Run the server and make sure it is listed in your LabRAD manager as "Emitter Server". 
 
-now run the client, the GUI text box should be displayed and blank.
+Run the client, the GUI text box should be displayed and blank.  The title of the window should be "Receiver Widget".  When the server emits a signal we expect the text box to show "Output!".
 
 In order for the server to emit the signal we must call the function emitSignal() from the emitter server. Open a python terminal, import labrad and connect to the server
 ```python
