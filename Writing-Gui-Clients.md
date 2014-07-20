@@ -292,3 +292,5 @@ When multiple GUI clients are combined into a single window, it is advantageous 
 ## Disables and Enables itself when servers are connected
 
 [guidelines](Writing-gui-clients-guidelines)
+
+[Back to Main Wiki](https://github.com/LabRAD/LabRAD/wiki)
