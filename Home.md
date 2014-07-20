@@ -18,8 +18,6 @@ LabRAD is currently being used in the following labs:
 
 ## Tutorial
 
-Twisted tutorial: http://krondo.com/blog/?page_id=1327
-
 Start using [node](wiki/Node-Server) server to launch other servers 
 
 How to use [Units](wiki/Units-in-LabRAD)
@@ -102,6 +100,8 @@ This section provides a centralized collection of LabRAD and related resources.
 
 You can read more about the LabRAD in the developer's [introduction](http://sourceforge.net/apps/trac/labrad/wiki) and a [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code is maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) along with a [guide](http://sourceforge.net/apps/trac/pylabrad/) for writing servers and clients in python, [pylabrad git](https://github.com/maffoo/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
 
+
+* [Twisted tutorial] (http://krondo.com/blog/?page_id=1327)
 * [labrad SourceForge Wiki] (http://sourceforge.net/apps/trac/labrad/wiki)
 * [pylabrad SourceForge Wiki] (http://sourceforge.net/apps/trac/pylabrad/)
 
