@@ -14,3 +14,5 @@ What happens if two clients try to access these settings simultaneously? If meas
 This long form can be replaced with
 
     self.lock.run(dev.measureA)
+
+[Back to Main Wiki](https://github.com/LabRAD/LabRAD/wiki)
