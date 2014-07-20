@@ -20,7 +20,7 @@ LabRAD is currently being used in the following labs:
 
 Writing GUI [Clients](wiki/Writing-Gui-Clients)
 
-Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
+Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers)
 
 Start using [node](wiki/Node-Server) server to launch other servers 
 
