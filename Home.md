@@ -102,7 +102,9 @@ You can read more about the LabRAD in the developer's [introduction](http://sour
 
 
 * [Twisted tutorial] (http://krondo.com/blog/?page_id=1327)
+
 * [labrad SourceForge Wiki] (http://sourceforge.net/apps/trac/labrad/wiki)
+
 * [pylabrad SourceForge Wiki] (http://sourceforge.net/apps/trac/pylabrad/)
 
 * Excellent [tutorial](http://git-scm.com/book) on using Git for version control.
