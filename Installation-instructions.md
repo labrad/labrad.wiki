@@ -68,3 +68,5 @@ These variables are added to ``/etc/environment/`` to make them global or to ``~
 These variables are added to  ``/etc/launchd.conf`` in the form
 
     setenv NAME VALUE
+
+[Back to Main Wiki](https://github.com/LabRAD/LabRAD/wiki)
