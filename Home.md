@@ -18,23 +18,21 @@ LabRAD is currently being used in the following labs:
 
 ## Tutorial
 
+Writing GUI [Clients](wiki/Writing-Gui-Clients)
+
+Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
+
 Start using [node](wiki/Node-Server) server to launch other servers 
 
-How to use [Units](wiki/Units-in-LabRAD)
-
 How to use [Signals](wiki/Signals-in-LabRAD)
+
+How to use [Units](wiki/Units-in-LabRAD)
 
 Advanced Twisted [Concepts](wiki/Advanced-Twisted)
 
 Learn more about the LabRAD [Manager](wiki/Labrad manager)
 
 Learn more about the [LabRAD Registry](wiki/Labrad Registry)
-
-
-Writing GUI [Clients](wiki/Writing-Gui-Clients)
-
-Writing LabRAD Servers [Basic](wiki/Writing-LabRAD-Servers-(Basic\))
-
 
 [Testing LabRAD servers](wiki/Testing-LabRAD-Servers)
 
