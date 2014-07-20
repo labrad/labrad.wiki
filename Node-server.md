@@ -66,3 +66,5 @@ flattened to ``'_'``.
 Not sure what the expected functionality is for such a case.
 Should the node server return ``['']`` instead of ``[]``, or is this a bug in
 ``labrad.types.getType``? Right now``getType(['str', None'])`` returns ``*s`` but ``getType([None, 'str']) `` returns ``*_``
+
+[Back to Main Wiki](https://github.com/LabRAD/LabRAD/wiki)
