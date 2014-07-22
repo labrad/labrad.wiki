@@ -10,6 +10,14 @@ The node server is started with the command
 
 Then the node server should then appear in the list of running servers of the Manager. The node server should never need to be restarted. Even if the Manager is restarted, the node server will reconnect automatically.
 
+#### Executable file
+
+On Windows you can create a file that runs "twistd -n labradnode".  To do this open a basic text file.  Put 
+
+twistd -n labradnode
+
+on the first line. Then save the file with a name such as "start labradnode" and make the ending .bat.  Files that end in .bat in Windows sequentially try and run each line on effectively the command prompt, so double click "start labradnode.bat" should startup the node client.
+
 On Windows, we explicitly specify the path to ```twistd.py```:
 
     python C:\Python27\Scripts\twistd.py -n labradnode
