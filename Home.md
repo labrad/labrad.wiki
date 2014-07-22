@@ -11,8 +11,6 @@ LabRAD is currently being used in the following labs:
 
 ## Getting Started
 
-* [making toc](wiki/toc)
-
 * [What is LabRAD](wiki/What-is-labrad) 
 * Follow the installation [instructions](wiki/Installation-instructions).
 * Now that you have LabRAD install some [servers and clients](wiki/NewExperiment)  that will allow storing data and plotting
