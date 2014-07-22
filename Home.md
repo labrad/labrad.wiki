@@ -1,6 +1,6 @@
 # LabRAD Guide
 
-[[__TOC__]]
+[[__toc__]]
 
 ## Introduction
 
