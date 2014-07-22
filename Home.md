@@ -101,4 +101,4 @@ You can read more about the LabRAD in this [thesis](http://web.physics.ucsb.edu/
 
 * [Twisted tutorial] (http://krondo.com/blog/?page_id=1327)
 
-* Excellent [tutorial](http://git-scm.com/book) on using Git for version control.
+* Excellent [tutorial](http://git-scm.com/book) on using Git for version control.  <-- this tutorial link appears to be broken.
