@@ -23,7 +23,7 @@ LabRAD is currently being used in the following labs:
 
 [Writing Basic LabRAD Servers](wiki/Writing-LabRAD-Servers)
 
-Start using [node](wiki/Node-Server) server to launch other servers 
+[Node Server](wiki/Node-Server) for launching other servers 
 
 [How to use Units](wiki/Units-in-LabRAD)
 
