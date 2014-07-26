@@ -47,13 +47,13 @@ Learn more about the [LabRAD Registry](wiki/Labrad Registry)
 
 ## Clients
 
-Semahpore [Client](wiki/Semahpore-Client)
+[Semahpore Client](wiki/Semahpore-Client)
 
-Drift Tracker Gui [Client](wiki/Drift-Tracker-Gui-Client)
+[Drift Tracker Gui Client](wiki/Drift-Tracker-Gui-Client)
 
-Switch Control [Client](wiki/Switch-Control-Gui-Client)
+[Switch Control Client](wiki/Switch-Control-Gui-Client)
 
-DDS Control [Client](wiki/DDS-Control-Gui-Client)
+[DDS Control Client](wiki/DDS-Control-Gui-Client)
 
 ## Servers
 
