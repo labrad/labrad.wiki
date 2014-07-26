@@ -3,7 +3,7 @@ Because pylabrad is based on twisted which is inherently asynchronous the testin
 To try some very basic testing use the testing_servers branch. Start the BasicServer.  Once this is started, in a shell navigate to the directory containing test_BasicServer.py.  Then from that directory run:
 
 ```
-> trial test_BasicServer.py
+> trial test_BasicServer
 ```
 
 Several tests should pass.
