@@ -63,14 +63,6 @@ Registry [Server](wiki/Registry-Server)
 
 Serial [Server](wiki/Serial-Server)
 
-APT Motor [Server](wiki/APT-Motor-Server)
-
-Andor Server [Server](wiki/Andor-Camera-Server)
-
-Pulser [Server](wiki/Pulser-Server)
-
-Multiplexer [Server](wiki/Multiplexer-Server)
-
 Data Vault [Server](wiki/Data-Vault-server)
 
 **GPIB Servers** 
@@ -80,18 +72,6 @@ Framework:
 * GPIB Device Manager
 
 
-
-Device Servers:
-* Agilent 33220A
-* Agilent E3633A
-* Agilent N5747A
-* Keithley 2100
-* Keithley 2110
-* Rigol DG4062
-* Rohde&Schwarz SMB100A
-* Tektronix TDS2014C
-* Tektronix TDS1002B
-* Thorlabs PM100A
 
 
 
