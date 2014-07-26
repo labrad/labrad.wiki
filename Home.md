@@ -67,21 +67,13 @@ These are servers that are not associated with a specific
 piece of hardware, but handle tasks such as loading initial
 values, or running experiments, etc.
 
-Node [Server](wiki/Node-Server)
 
-Registry [Server](wiki/Registry-Server)
-
-Serial [Server](wiki/Serial-Server)
-
-Data Vault [Server](wiki/Data-Vault-server)
 
 **GPIB Servers** 
 
 Framework:
 * GPIB Bus [Server](wiki/GPIB-bus-server)
 * GPIB Device Manager
-
-
 
 
 
