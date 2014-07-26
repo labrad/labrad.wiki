@@ -1,0 +1,1 @@
+This is a list of devices that have servers and sometimes clients written for them.  The polish on these servers varies, but they are functional. 
