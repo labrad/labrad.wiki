@@ -15,6 +15,8 @@ This is a list of devices that have servers and sometimes clients written for th
 * [Andor Server Server](wiki/Andor-Camera-Server)
 * [Multiplexer and WS7 Wavemeter Server](wiki/Multiplexer-Server)
 * Multiplexer and WS-U Wavemeter Server
+* AVT G-032 B Camera Server
+* Rigol DG1022A Server
 
 ### Homemade Hardware
 * Pulser [Server](wiki/Pulser-Server)
