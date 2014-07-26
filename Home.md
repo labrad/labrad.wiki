@@ -45,7 +45,7 @@ Learn more about the [LabRAD Registry](wiki/Labrad Registry)
 * context
 * how to write experiments
 
-## Client Descriptions
+## Clients
 
 Semahpore [Client](wiki/Semahpore-Client)
 
