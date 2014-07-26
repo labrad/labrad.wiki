@@ -38,13 +38,13 @@ Learn more about the [LabRAD Registry](wiki/Labrad Registry)
 [Advanced Twisted Concepts](wiki/Advanced-Twisted)
 
 
-##Topics:
+##### Tutorial to be written
 
-* @setting, description for variables, upper/lower case
-* @inlinecallbacks
-* yield
-* context
-* how to write experiments
+@setting, description for variables, upper/lower case
+@inlinecallbacks
+yield
+context
+how to write experiments
 
 ## Clients
 
