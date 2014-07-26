@@ -42,7 +42,7 @@ key = ramp_time
 
 value = ('parameter', [0.0 ms, 1000.0 ms, 30.0 ms])
 ```
-This is now a labrad.units type with units of seconds.  The units, including order of magnitude, have to be identical for the min, max and default values.  Note: floats in the LabRAD Registry must include a number after the decimal point.
+This is now a labrad.units type with units of seconds.  The units, including order of magnitude, have to be identical for the min, max and default values.  [Note](wiki/LabRAD-idiosyncrasies): floats in the LabRAD Registry must include a number after the decimal point.
 
 
 #### Supported types
