@@ -13,6 +13,7 @@ This is a list of devices that have servers and sometimes clients written for th
 * Thorlabs PM100A
 * [APT Motor Server](wiki/APT-Motor-Server)
 * [Andor Server Server](wiki/Andor-Camera-Server)
+* [Multiplexer and WS7 Wavemeter Server](wiki/Multiplexer-Server)
 
 ### Homemade Hardware
 * Pulser [Server](wiki/Pulser-Server)
