@@ -84,10 +84,22 @@ Framework:
 
 ## Resources
 
-This section provides a centralized collection of LabRAD and related resources.
+This section provides a centralized collection of LabRAD and LabRAD related resources.
 
-You can read more about the LabRAD in this [thesis](http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) describing the ideas. The developer's code is maintained in separate repositories for [LabRAD manager](http://sourceforge.net/projects/labrad/?source=directory), [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended), [pylabrad git](https://github.com/martinisgroup/pylabrad), [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended) and [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
+* You can read more about the LabRAD in [Ansmann's thesis] (http://web.physics.ucsb.edu/~martinisgroup/theses/Ansmann2009.pdf) 
 
+#### Developer's code 
+* [LabRAD manager repository](http://sourceforge.net/projects/labrad/?source=directory) 
+
+* [pylabrad sourceforge](http://sourceforge.net/projects/pylabrad/?source=recommended) 
+
+* [pylabrad git](https://github.com/martinisgroup/pylabrad)
+
+* [LabRAD Modules](http://sourceforge.net/projects/labradmodules/?source=recommended)
+
+* [LabRAD for Delphi](http://sourceforge.net/projects/labrad4delphi/?source=recommended).
+
+#### Other resources
 
 * [Twisted tutorial] (http://krondo.com/blog/?page_id=1327)
 
