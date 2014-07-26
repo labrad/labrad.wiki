@@ -55,7 +55,17 @@ Switch Control [Client](wiki/Switch-Control-Gui-Client)
 
 DDS Control [Client](wiki/DDS-Control-Gui-Client)
 
-## Server Descriptions
+## Servers
+
+### [Device Servers](wiki/Devices-with-Written-Servers)
+These are servers for devices from
+companies, or in a few specific cases homebuilt scientific
+equipment.
+
+### [Abstract Device Servers](wiki/Abstract-Device-Servers)
+These are servers that are not associated with a specific
+piece of hardware, but handle tasks such as loading initial
+values, or running experiments, etc.
 
 Node [Server](wiki/Node-Server)
 
