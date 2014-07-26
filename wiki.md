@@ -30,7 +30,6 @@ To add the number of ramp steps
 
 ```python
 key = ramp_steps
-
 value = ('parameter', [2, 100, 10])
 ```
 This sets the minimum number of ramp steps to 2, the maximum to 100, and the default value to 10.  This will control how many steps to take in a given free expansion measurement.
@@ -39,7 +38,6 @@ Then we want to include the total time over which we are stepping the ramp
 
 ```python
 key = ramp_time
-
 value = ('parameter', [0.0 ms, 1000.0 ms, 30.0 ms])
 ```
 This is now a labrad.units type with units of seconds.  The units, including order of magnitude, have to be identical for the min, max and default values.  [Note](wiki/LabRAD-idiosyncrasies): floats in the LabRAD Registry must include a number after the decimal point.
