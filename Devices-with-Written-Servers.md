@@ -11,8 +11,8 @@ This is a list of devices that have servers and sometimes clients written for th
 * Tektronix TDS2014C
 * Tektronix TDS1002B
 * Thorlabs PM100A
-* APT Motor [Server](wiki/APT-Motor-Server)
-* Andor Server [Server](wiki/Andor-Camera-Server)
+* [APT Motor Server](wiki/APT-Motor-Server)
+* [Andor Server Server](wiki/Andor-Camera-Server)
 
 ### Homemade Hardware
 * Pulser [Server](wiki/Pulser-Server)
