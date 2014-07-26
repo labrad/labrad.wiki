@@ -103,4 +103,4 @@ This section provides a centralized collection of LabRAD and LabRAD related reso
 
 * [Twisted tutorial] (http://krondo.com/blog/?page_id=1327)
 
-* Excellent [Git tutorial](http://git-scm.com/book) on using Git for version control. 
+* Excellent [Git tutorial](http://git-scm.com/book) 
