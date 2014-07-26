@@ -41,9 +41,13 @@ Learn more about the [LabRAD Registry](wiki/Labrad Registry)
 ##### Tutorial to be written
 
 @setting, description for variables, upper/lower case
+
 @inlinecallbacks
+
 yield
+
 context
+
 how to write experiments
 
 ## Clients
