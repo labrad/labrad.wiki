@@ -16,9 +16,22 @@ When the Parameter Vault starts, the parameters are loaded from the Registry. Th
 
 ## Registry Saving
 
-The parameters are initially retrieved from the LabRAD Registry. The directory is set with ```registryDirectory``` list in the server to be ```['','Servers', 'Parameter Vault']```. In that path, any folder will become a collection of the parameters that are stored inside. The parameters are stored as key-value pairs where key is the name of the parameter and value is a tuple in the form (parameterType, value). Here parameterType is a string e.g 'parameter' or 'scan' and value is the corresponding parameter value.
+The parameters are initially retrieved from the LabRAD Registry. The directory is set with ```registryDirectory``` list in the server to be ```['','Servers', 'Parameter Vault']```. In that path, any folder will become a collection of the parameters that are stored inside. The parameters are stored as key-value pairs where key is the name of the parameter and value is a tuple in the form (parameterType, value). Here parameterType is a string, e.g. 'parameter' or 'scan', and the value is the corresponding parameter value.
 
-## Supported types
+### Getting started
+The clearest way to get started using parameter vault is to manually add some parameters (as key value pairs) to a collection via the Registry editor.  
+
+#### Example
+Navigate to the Parameter Vault directory in the Registry editor and start a new collection by adding a folder.  For example "MOT_free_expansion".  Then open this folder in the Registry editor.
+
+We are envisioning using this collection to ramp values for measuring the free expansion of a MOT to extract its temperature. We will want some fixed values such as the number of ramp steps to take for a given free expansion measurement, and the total time over which to perform the ramp.
+
+To add the number of ramp steps
+key = ramp_steps
+value = 
+
+
+#### Supported types
 
 * **Bool**. Stores a boolean value, the syntax is ('bool', False).
 
