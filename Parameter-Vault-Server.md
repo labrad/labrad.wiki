@@ -27,8 +27,13 @@ Navigate to the Parameter Vault directory in the Registry editor and start a new
 We are envisioning using this collection to ramp values for measuring the free expansion of a MOT to extract its temperature. We will want some fixed values such as the number of ramp steps to take for a given free expansion measurement, and the total time over which to perform the ramp.
 
 To add the number of ramp steps
+
+```python
 key = ramp_steps
-value = 
+
+value = ('parameter', [2, 100, 10])
+```
+
 
 
 #### Supported types
