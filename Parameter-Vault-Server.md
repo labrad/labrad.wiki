@@ -16,7 +16,7 @@ When the Parameter Vault starts, the parameters are loaded from the Registry. Th
 
 ## Registry Saving
 
-The parameters are initially retrieves from the Registry. The directory is set with ```registryDirectory``` list in the server to be ```['','Servers', 'Parameter Vault']```. In that path, any folder will become a collection of the parameters that are stored inside. The parameters are stored as key-value pairs where key is the name of the parameter and value is a tuple in the form (parameterType, value). Here parameterType is a string e.g 'parameter' or 'scan' and value is the corresponding parameter value.
+The parameters are initially retrieved from the LabRAD Registry. The directory is set with ```registryDirectory``` list in the server to be ```['','Servers', 'Parameter Vault']```. In that path, any folder will become a collection of the parameters that are stored inside. The parameters are stored as key-value pairs where key is the name of the parameter and value is a tuple in the form (parameterType, value). Here parameterType is a string e.g 'parameter' or 'scan' and value is the corresponding parameter value.
 
 ## Supported types
 
