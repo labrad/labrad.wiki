@@ -1,4 +1,7 @@
-This page should get a completely new user from zero to running a basic interaction with a server. I place stubs for needed sections below
+This page should get a completely new user from zero to running a basic interaction with a server. The idea is to get a newcommer to understand how LabRAD can help that person's research effort.
+
+
+I place stubs for possible sections below
 
 ### Introduction
 
