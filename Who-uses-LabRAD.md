@@ -1,4 +1,5 @@
 - LabRAD was created by the [Martinis group](http://web.physics.ucsb.edu/~martinisgroup/) at UCSB.
+- [Campbell lab](http://campbellgroup.physics.ucla.edu/) at UCLA.
 - [Google Quantum AI](https://plus.google.com/+QuantumAILab/posts)
 - [Haohua Wang](http://physics.zju.edu.cn/english/redir.php?catalog_id=8040&object_id=8178) at Zhejiang University
 - [Jayich lab](http://www.10-9lab.com/) at UCSB
