@@ -1,6 +1,7 @@
-This guide is not complete. It is under active development. For now, please direct all questions toward any of the listed developers of this organization. To make your life a little easier, here's my email
-
-sank@physics.ucsb.edu
+This guide is not complete.
+It is under active development.
+If you have *any* questions please post them in the issue tracker.
+We are very responsive and will often respond within a few hours.
 
 ----------------------------------------------
 
