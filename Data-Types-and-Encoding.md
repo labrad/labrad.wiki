@@ -1,6 +1,6 @@
 ## Basic Types
 
-| Type Tag | Description | Encoding | Notes |
+| Tag | Description | Encoding | Notes |
 |----------|-------------|----------|-------|
 | `b` | boolean, true or false | 1 byte | canonically encoded as `0x00` (false) or `0x01` (true); any other non-zero byte should also be interpreted as true when decoding |
 | `i` | 32-bit signed integer | 4 bytes | |
@@ -15,7 +15,7 @@
 
 Composite types are built up from other types (basic types and other composites). In this table we use `X`, `Y` and `Z` to stand for valid type tags.
 
-| Type Tag | Description | Encoding | Notes |
+| Tag | Description | Encoding | Notes |
 |----------|-------------|----------|-------|
 | `(XYZ...)` | cluster of one or more data items | cluster elements encoded one after another | example: `(v[m]s)` represents a value with units of meters, followed by a byte string. This would be encoded as an 8-byte float, followed by a 4-byte length and then length bytes for the string. |
 | `*X` or `*nX` | 1- or n-dimensional array of elements of type `X`. | n 4-byte integers giving the array shape, followed by all elements in row-major (C-style) order. | In some cases, an empty array must be encoded and we do not know its element type. This will have a tag of `*_` or `*n_` and the size of the array (product of dimensions) must be 0. |
@@ -29,6 +29,9 @@ When describing what types are accepted by a remotely-callable server setting, o
 We can also build up patterns by using this wildcard as part of a larger pattern, for example the pattern `*2?` would match a 2-D array with any element type.
 
 Note that patterns are not themselves valid types. They are used as metadata to describe the set of allowed types that can be sent to a particular setting, but no data will ever have type `?`, for example.
+
+
+## Tag/Pattern Annotations
 
 Since type patterns are metadata meant to describe the data that can be sent to a server, they can also contain additional human-readable annotations to convey additional information, commas to separate cluster elements, and whitespace for clarity. In particular, curly braces can be used to include comments inline in type patterns, and anything after a trailing colon will also be interpreted as a comment. Also, if a top-level data item is a cluster, the outermost parens can be dropped. Hence, the following are all equivalent:
 
