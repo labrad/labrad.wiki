@@ -5,7 +5,7 @@
 | `b` | boolean, true or false | 1 byte | canonically encoded as `0x00` (false) or `0x01` (true); any other non-zero byte should also be interpreted as true when decoding |
 | `i` | 32-bit signed integer | 4 bytes | |
 | `w` | 32-bit unsigned integer | 4 bytes | the tag `w` was meant to stand for "word", although this does not correspond to a CPU word, which will likely be 64-bit on most modern systems |
-| `s` | string of bytes | 4-byte length + length bytes | There is currently no separate type explicitly for textual data. Text encoded as `s` should use UTF-8.|
+| `s` | string of bytes | 4-byte length + length bytes | There is currently no separate type explicitly for textual data. Text encoded as `s` should use UTF-8.  In the future this type will be exclusively UTF-8 text. |
 | `v` or `v[<unit>]` | 64-bit floating point | 8 bytes, IEEE 754 | see discussion of units below |
 | `c` or `c[<unit>]` | 128-bit complex number | 8-byte real part + 8-byte imaginary part | see discussion of units below |
 | `t` | timestamp | 8-byte signed int (seconds since 1904-01-01T00:00:00Z) + 8-byte unsigned int representing fractions of a second | this format originated with LabVIEW |
