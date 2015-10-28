@@ -5,6 +5,7 @@
 - [Songi Han](http://www.chem.ucsb.edu/hangroup/) at UCSB
 - [Jayich lab](http://www.10-9lab.com/) at UCSB
 - [Quantum nanoelectronics lab](http://research.physics.berkeley.edu/siddiqi/) (I. Siddiqi) at Berkeley
+- Jeff Thompson at Princeton
 - [Haohua Wang](http://physics.zju.edu.cn/english/redir.php?catalog_id=8040&object_id=8178) at Zhejiang University
 - [Jun Ye](http://jilawww.colorado.edu/YeLabs/) JILA
 - [Yi Yin](http://physics.zju.edu.cn/english/redir.php?catalog_id=8040&object_id=11891) at Zhejian University
