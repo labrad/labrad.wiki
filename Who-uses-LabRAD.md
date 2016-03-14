@@ -6,7 +6,7 @@
 - [Jayich lab](http://www.10-9lab.com/) at UCSB
 - [MIT Lincoln Laboratory](https://www.ll.mit.edu/)
 - [Quantum nanoelectronics lab](http://research.physics.berkeley.edu/siddiqi/) (I. Siddiqi) at Berkeley
-- Jeff Thompson at Princeton
+- [Jeff Thompson](http://ee.princeton.edu/people/faculty/jeff-thompson) at Princeton
 - [Haohua Wang](http://physics.zju.edu.cn/english/redir.php?catalog_id=8040&object_id=8178) at Zhejiang University
 - [Jun Ye](http://jilawww.colorado.edu/YeLabs/) JILA
 - [Yi Yin](http://physics.zju.edu.cn/english/redir.php?catalog_id=8040&object_id=11891) at Zhejian University
