@@ -3,7 +3,6 @@
 - [Google Quantum AI](https://plus.google.com/+QuantumAILab/posts)
 - [Hartmut Haeffner](http://research.physics.berkeley.edu/haeffner/) at Berkeley
 - [Songi Han](http://www.chem.ucsb.edu/hangroup/) at UCSB
-- [Jayich lab](http://www.10-9lab.com/) at UCSB
 - [McDermott lab](https://www.physics.wisc.edu/people/robert-fmcdermott) at Wisconsin.
 - [MIT Lincoln Laboratory](https://www.ll.mit.edu/)
 - [Quantum nanoelectronics lab](http://research.physics.berkeley.edu/siddiqi/) (I. Siddiqi) at Berkeley
